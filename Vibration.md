@@ -45,7 +45,7 @@ Nope vibration: series of three weak booms (For iOS: only available with the hap
 
 #### Pattern
 
-```
+```csharp
 long [] pattern = { 0, 1000, 1000, 1000, 1000 };
 Vibration.Vibrate ( pattern, -1 );
 ```
