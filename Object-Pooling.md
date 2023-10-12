@@ -13,7 +13,7 @@ Or you can create `Pools` by (`Sunflower` on the windows bar > `Create Pools`)
 
 - Demo
 
-```
+```csharp
 using UnityEngine;
 using VirtueSky.ObjectPooling;
 
