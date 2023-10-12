@@ -2,7 +2,7 @@
 (Supports applovin 5.11.3 and google admob 8.5.2)
 
 
-# Use
+## Use
 - After installation, open Adsetting to set up AdUnit Id
   
     (Ctrl + E or GameControl -> adSetting to open Adsetting)
