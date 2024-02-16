@@ -1,4 +1,5 @@
 ### Content
+- [Control Panel](https://github.com/VirtueSky/sunflower/wiki/Control-Panel)
 - [BaseMono](https://github.com/VirtueSky/sunflower/wiki/BaseMono)
 - [Advertising](https://github.com/VirtueSky/sunflower/wiki/Advertising)
 - [ObjectPooling](https://github.com/VirtueSky/sunflower/wiki/Object-Pooling)
