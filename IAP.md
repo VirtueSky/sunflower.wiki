@@ -45,3 +45,29 @@ public class IapRemoveAdsFail : IapPurchaseFailed
 
 ### Attach IapManager to the object in the scene
 ![iapM](https://github.com/VirtueSky/sunflower/assets/56286032/5a2b3678-d8fa-4484-8428-96c8951cbf56)
+### Handle Script to use
+- Demo Script
+```csharp
+
+using UnityEngine;
+using VirtueSky.Iap;
+
+public class IapTest : MonoBehaviour
+{
+    public IapDataVariable removeAds;
+    public EventIapProduct eventIapProduct;
+    public EventIsPurchaseProduct eventIsPurchaseProduct;
+
+    public void BuyRemoveAds()
+    {
+        removeAds.OnPurchaseCompleted(() => { Debug.Log("Remove Ads Completed"); }).Purchase(eventIapProduct);
+    }
+
+    public bool IsBuyRemoveAds()
+    {
+        return eventIsPurchaseProduct.Raise(removeAds);
+    }
+}
+
+```
+![Screenshot 2024-02-16 174939](https://github.com/VirtueSky/sunflower/assets/56286032/00f27c8a-e8b4-44dd-8d18-8c6580702634)
