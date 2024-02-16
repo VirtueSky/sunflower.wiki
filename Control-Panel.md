@@ -1,2 +1,3 @@
 Sunflower control center
-- Use menu item 
+- Use MenuItem `Sunflower -> Control Panel` or shortcut `Alt+1 / Option+1` to open Control Panel
+- Control Panel 
