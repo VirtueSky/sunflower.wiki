@@ -1,11 +1,7 @@
 ### Use
-- Create ScriptableObject Pools (Right-click on the folder in assets > `Create` > `ObjectPooling` > `Pools`)
+- Create ScriptableObject Pools (Open tab Pools Sunflower Control Panel)
 
-![Screenshot 2023-10-10 at 23 08 09](https://github.com/VirtueSky/sunflower/assets/126542083/c414d912-ed44-417f-abc0-cbb99e09bf0d)
-
-Or you can create `Pools` by (`Sunflower` on the windows bar > `Create Pools`)
-
-![Screenshot 2023-10-10 at 23 13 25](https://github.com/VirtueSky/sunflower/assets/126542083/9b3e414b-d6fe-469e-9151-6bf50b3f19db)
+![Pools](https://github.com/VirtueSky/sunflower/assets/56286032/bb2ab375-1b0a-4837-b0d8-faec02994c34)
 
 - After create `Pools`, declare Pool in class and drag ScriptableObject Pools from asset to inspector to use.
 
