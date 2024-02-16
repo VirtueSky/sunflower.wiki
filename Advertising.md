@@ -3,14 +3,12 @@
 
 
 ## Use
-- After installation, open Adsetting to set up AdUnit Id
-  
-    (Ctrl + E or GameControl -> adSetting to open Adsetting)
-
-    ![OpenAdsetting](https://github.com/wolf-package/advertising/assets/126542083/fc1d053d-56cc-4126-a6db-6cf03a2a6b46)
-- You can choose Ad Network Applovin for Admob and click `Create` button to create AdUnitiVariable
-  
-    ![Adsetting](https://github.com/wolf-package/advertising/assets/126542083/d5026c44-61bd-4c29-a6de-e2d84003d24e)
+- Open tab Advertising in Sunflower Control Panel
+![Screenshot 2024-02-16 165955](https://github.com/VirtueSky/sunflower/assets/56286032/21d8eff0-adca-450b-b95d-01fd31c7492d)
+  - Create AdClient and AdVariable  
+  - Choose AdNetwork Max or Admob 
+  - You can click install sdk if your project doesn't have it yet.
+  - Add Scripting Define Symbols to use
 
 - Set id for AdUnitVariable
 
@@ -20,17 +18,9 @@
   
     ![idtest](https://github.com/wolf-package/advertising/assets/126542083/7ec8241b-5449-478d-be61-40eb38e53334)
 
-- Attach `Advertising` to the object in the scene (loading scene) to load the ad
+- Attach `Advertising` to the object in the scene to load the ads
   
     ![Adsvertising](https://github.com/wolf-package/advertising/assets/126542083/47b53d5a-a65f-41be-b2f9-8e06cd09cb77)
-
-- Import `Scripting Define Symbols` in `Project Settings` > `Player` > `Other Settings`
-    -   For Applovin: `VIRTUESKY_ADS` and `ADS_APPLOVIN`
-    -   For Admob: `VIRTUESKY_ADS` and `ADS_ADMOB`
-    -   For Tracking Adjust: `VIRTUESKY_ADJUST`
-    -   For Tracking Firebase Analytic: `VIRTUESKY_FIREBASE_ANALYTIC`
-      
-    ![Screenshot 2023-10-03 175544](https://github.com/wolf-package/advertising/assets/56286032/44ab8706-b06e-49da-86fa-c67663ed4339)
 
 
 - Script show ads (demo)
