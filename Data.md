@@ -1,5 +1,5 @@
 ### Dependence
-- Use Newtonsoft.Json library
+- Use Newtonsoft.Json to serialize data
 ### Use
 - You need to use the library `using VirtueSky.DataStorage;`
 - Get Data: `GameData.Get("KEY", valueDefault);`
