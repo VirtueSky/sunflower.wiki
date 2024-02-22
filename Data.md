@@ -1,5 +1,7 @@
 ### Dependence
-- Use Newtonsoft.Json to serialize data
+- Use Newtonsoft.Json to serialize data (version < 2.4.5)
+- Starting from version 2.4.6, the data system changes, switch to using [Unity.Serialization](https://docs.unity3d.com/Packages/com.unity.serialization@3.1/manual/index.html) to serialize binary data
+- Please consider carefully before updating to the new version (may cause loss of previous data)
 ### Use
 - You need to use the library `using VirtueSky.DataStorage;`
 - Get Data: `GameData.Get("KEY", valueDefault);`
