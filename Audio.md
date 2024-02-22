@@ -23,3 +23,5 @@ SoundComponent contains an AudioSource to control (play) an AudioClip
 SoundComponentPool is responsible for spawning/despawning SoundComponent
 
 ![sound pool](https://github.com/VirtueSky/sunflower/assets/102142404/3e7cfa13-66e7-44a5-a5be-7b8c316cad10)
+
+### SoundData
