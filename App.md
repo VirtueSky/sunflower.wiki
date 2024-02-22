@@ -1,0 +1,1 @@
+App is the struct helper reference to `MonoGlobal`. It provides the following support methods
