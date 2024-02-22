@@ -13,6 +13,13 @@
 ### SoundComponent
 - Create a prefab `SoundComponent`
 
-![SoundComponent](https://github.com/VirtueSky/sunflower/assets/102142404/df13ed17-5854-42ac-bc3e-60f031f59374)
+SoundComponent contains an AudioSource to control (play) an AudioClip
+
+![soundcom](https://github.com/VirtueSky/sunflower/assets/102142404/4e31a0f3-66c3-46cd-a50f-2266fa9e952c)
+
 
 - Drag the `SoundCompoent` into the created `SoundComponentPool` and attach it to the `AudioManager`
+
+SoundComponentPool is responsible for spawning/despawning SoundComponent
+
+![sound pool](https://github.com/VirtueSky/sunflower/assets/102142404/3e7cfa13-66e7-44a5-a5be-7b8c316cad10)
