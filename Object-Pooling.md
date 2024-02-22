@@ -34,3 +34,43 @@ public class TestPools : MonoBehaviour
     }
 }
 ```
+
+### Or you can customize GameObject Pool according to the example below
+```csharp
+using UnityEngine;
+using VirtueSky.ObjectPooling;
+
+[CreateAssetMenu(menuName = "GameObjectPool/CurrencyPool", fileName = "currency_pool")]
+public class CurrencyPool : GameObjectPool
+{
+}
+```
+- Create ScriptableObject CurrencyPool
+
+![Screenshot 2024-02-22 171512](https://github.com/VirtueSky/sunflower/assets/102142404/25e4e8d0-c3e8-41a7-814a-dcea642e3c38)
+
+- You need to drag the prefab into the GameObject Pool
+- Use GameObject Pool
+```csharp
+public class Test : MonoBehaviour
+{
+    public CurrencyPool currencyPool;
+    public Transform parent;
+    private GameObject coin;
+
+    private void Start()
+    {
+        currencyPool.PreSpawn();
+    }
+
+    void Spawn()
+    {
+        coin = currencyPool.Spawn(transform);
+    }
+
+    void DeSpawn()
+    {
+        currencyPool.DeSpawn(coin);
+    }
+}
+```
