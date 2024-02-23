@@ -8,3 +8,4 @@
 - [Vibration](https://github.com/VirtueSky/sunflower/wiki/Vibration)
 - [Data](https://github.com/VirtueSky/sunflower/wiki/Data)
 - [Audio](https://github.com/VirtueSky/sunflower/wiki/Audio)
+- [Scriptable Architecture](https://github.com/VirtueSky/sunflower/wiki/Scriptable-Architecture)
