@@ -1,4 +1,4 @@
-### Dependence
+### Introduction
 - Use Newtonsoft.Json to serialize data (version < 2.4.5)
 - Starting from version 2.4.6, the data system changes, switch to using [Unity.Serialization](https://docs.unity3d.com/Packages/com.unity.serialization@3.1/manual/index.html) to serialize binary data
 - Data allows you to store data in byte[] form in blocks called profiles. Each profile is a Dictionary with the key as a string and the value as a byte[].
