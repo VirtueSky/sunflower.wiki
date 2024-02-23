@@ -25,3 +25,86 @@ SoundComponentPool is responsible for spawning/despawning SoundComponent
 ![sound pool](https://github.com/VirtueSky/sunflower/assets/102142404/3e7cfa13-66e7-44a5-a5be-7b8c316cad10)
 
 ### SoundData
+- `SoundData` contains `AudioClip`, and `loop`, `volume`, `fade music` parameters for customization
+- Create `SoundData` from `Sunflower Control Panel`
+
+![sound_data](https://github.com/VirtueSky/sunflower/assets/102142404/ae1a9ce6-f59a-4a3c-a5db-05ae0b33744c)
+
+- Note: If you drag more than one `AudioClip` into the list, `SoundData` will return a random `AudioClip` in the list
+### Play Sound FX and Music Background
+```csharp
+
+using UnityEngine;
+using VirtueSky.Audio;
+
+public class PlayAudio : MonoBehaviour
+{
+    public PlayMusicEvent playMusicEvent;
+    public PauseMusicEvent pauseMusicEvent;
+    public StopMusicEvent stopMusicEvent;
+    public ResumeMusicEvent resumeMusicEvent;
+
+    public PlaySfxEvent playSfxEvent;
+    public PauseSfxEvent pauseSfxEvent;
+    public ResumeSfxEvent resumeSfxEvent;
+    public FinishSfxEvent finishSfxEvent;
+    public StopSfxEvent stopSfxEvent;
+    public StopAllSfxEvent stopAllSfxEvent;
+
+    public SoundData musicGame;
+    public SoundData soundPlayer;
+
+
+    public void PlayMusicGame()
+    {
+        playMusicEvent.Raise(musicGame);
+    }
+
+
+    public void PauseMusicGame()
+    {
+        pauseMusicEvent.Raise();
+    }
+
+
+    public void ResumeMusicGame()
+    {
+        resumeMusicEvent.Raise();
+    }
+
+    public void StopMusicGame()
+    {
+        stopMusicEvent.Raise();
+    }
+
+    public void PlaySoundPlayer()
+    {
+        playSfxEvent.Raise(soundPlayer);
+    }
+
+    public void PauseSoundPlayer()
+    {
+        pauseSfxEvent.Raise(soundPlayer);
+    }
+
+    public void ResumeSoundPlayer()
+    {
+        resumeSfxEvent.Raise(soundPlayer);
+    }
+
+    public void FinishSoundPlayer()
+    {
+        finishSfxEvent.Raise(soundPlayer);
+    }
+
+    public void StopSoundPlayer()
+    {
+        stopSfxEvent.Raise(soundPlayer);
+    }
+
+    public void StopAllSoundFX()
+    {
+        stopAllSfxEvent.Raise();
+    }
+}
+```
