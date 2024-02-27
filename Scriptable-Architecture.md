@@ -68,7 +68,7 @@ You can listener event by component `Event Listener` or by code
 
 #### Listener by code
 
-- Use `AddListener`
+- Use `AddListener` to subscribe and unsubscribe
 
 ```csharp
 
@@ -91,7 +91,7 @@ You can listener event by component `Event Listener` or by code
 
 ```
 
-- User `OnRaised`
+- Use `OnRaised` to subscribe and unsubscribe
 
 ```csharp
 
