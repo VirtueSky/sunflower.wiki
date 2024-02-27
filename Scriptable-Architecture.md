@@ -20,4 +20,12 @@ Scriptable Objects are an immensely powerful yet often underutilized feature of 
 
 ![create_event3](https://github.com/VirtueSky/sunflower/assets/102142404/9e3f3f05-0f45-4184-8a27-ef4e429f8ae3)
 
+- Scriptable Event no parameter
+
+![event_noparm](https://github.com/VirtueSky/sunflower/assets/102142404/f29abba9-1ea1-4b38-9325-0cce8171b631)
+
+
+- Scriptable Event has parameter (int, float, string, bool, vector3,...)
+
+![event_float](https://github.com/VirtueSky/sunflower/assets/102142404/36ed4b2e-a93a-4ecc-b063-f2a1cfb9e38a)
 
