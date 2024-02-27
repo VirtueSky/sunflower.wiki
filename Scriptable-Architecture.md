@@ -67,3 +67,49 @@ You can listener event by component `Event Listener` or by code
   + `Response()` : Response() works similarly to a button's `OnClick`, When the above `Event` is raised, the functions embedded in `Response()` will be called
 
 #### Listener by code
+
+- Use `AddListener`
+
+```csharp
+
+ public EventNoParam playerAttackEvent;
+
+    private void OnEnable()
+    {
+        playerAttackEvent.AddListener(HandleAttack);
+    }
+
+    private void OnDisable()
+    {
+        playerAttackEvent.RemoveListener(HandleAttack);
+    }
+
+    void HandleAttack()
+    {
+        // Attack
+    }
+
+```
+
+- User `OnRaised`
+
+```csharp
+
+public EventNoParam playerAttackEvent;
+
+    private void OnEnable()
+    {
+        playerAttackEvent.OnRaised += HandleAttack;
+    }
+
+    private void OnDisable()
+    {
+        playerAttackEvent.OnRaised -= HandleAttack;
+    }
+
+    void HandleAttack()
+    {
+        // Attack
+    }
+
+```
