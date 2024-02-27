@@ -31,7 +31,7 @@ Scriptable Objects are an immensely powerful yet often underutilized feature of 
 
 ### Raise Events
   You can raise events by code or by the inspector (`Enable Debug Field` > button `Raise Event`)
-- Raise by code
+#### Raise by code
 
 ```csharp
 
@@ -46,7 +46,7 @@ public class Player : MonoBehaviour
 }
 
 ```
-- Raise by inspector (`Enable Debug Field` > button `Raise Event`)
+#### Raise by inspector (`Enable Debug Field` > button `Raise Event`)
 
 ![event_noparm](https://github.com/VirtueSky/sunflower/assets/102142404/93b15d5e-cbdf-4874-a6cb-4f884b040197)
 
@@ -54,5 +54,16 @@ public class Player : MonoBehaviour
 ### Listener Events
 
 You can listener event by component `Event Listener` or by code
-- Listener by component
-- Listener by code
+#### Listener by component
+
+
+![listener event 2](https://github.com/VirtueSky/sunflower/assets/102142404/301bcf20-50bf-49f8-9178-6a2e68024f1f)
+
+- `Binding`
+  + `UNTIL_DISABLE` : the event is subscribed when `OnEnable()` and unsubscribed when `OnDisable()` 
+  + `UNTIL_DESTROY` : the event is subscribed when `Awake()` and unsubscribed when `OnDestroy()` 
+- `Event Response Data`
+  + `Event` : Drag scriptable event here
+  + `Response()` : Response() works similarly to a button's `OnClick`, When the above `Event` is raised, the functions embedded in `Response()` will be called
+
+#### Listener by code
