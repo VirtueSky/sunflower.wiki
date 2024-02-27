@@ -29,3 +29,29 @@ Scriptable Objects are an immensely powerful yet often underutilized feature of 
 
 ![event_float](https://github.com/VirtueSky/sunflower/assets/102142404/36ed4b2e-a93a-4ecc-b063-f2a1cfb9e38a)
 
+### Raise Events
+  You can raise events by code or by the inspector (`Enable Debug Field` > button `Raise Event`)
+- Raise by code
+
+```csharp
+
+public class Player : MonoBehaviour
+{
+    public EventNoParam playerAttackEvent;
+
+    public void Attack()
+    {
+        playerAttackEvent.Raise();
+    }
+}
+
+```
+- Raise by inspector (`Enable Debug Field` > button `Raise Event`)
+
+![event_noparm](https://github.com/VirtueSky/sunflower/assets/102142404/93b15d5e-cbdf-4874-a6cb-4f884b040197)
+
+
+### Listener Events
+
+
+
