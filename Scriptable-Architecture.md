@@ -113,3 +113,5 @@ public EventNoParam playerAttackEvent;
     }
 
 ```
+
+## Scriptable Variable
