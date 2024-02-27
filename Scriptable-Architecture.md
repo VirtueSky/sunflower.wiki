@@ -6,3 +6,18 @@ Scriptable Objects are an immensely powerful yet often underutilized feature of 
 ![01-image-F-1020x574](https://github.com/VirtueSky/sunflower/assets/102142404/46d5ddb2-56fc-49c3-bbae-f5a0751e594d)
 
 ## Scriptable Event
+### Create `Scriptable Event`
+  You can create `Scriptable Event` by 3 option
+- Option 1: via menu `Create` > `Sunflower` > `Scriptable` > `Event`
+
+![create_event1](https://github.com/VirtueSky/sunflower/assets/102142404/ad87be47-b3b7-49af-bf9d-a70e0ee98569)
+
+- Option 2: menu item `Sunflower` > `Scriptable` > `Create Event`
+
+![create_event2](https://github.com/VirtueSky/sunflower/assets/102142404/8b665073-4a84-4365-8b4e-5dd38e6610d9)
+
+- Option 3: Open tab `Scriptable Event` in `Sunflower Control Panel` 
+
+![create_event3](https://github.com/VirtueSky/sunflower/assets/102142404/9e3f3f05-0f45-4184-8a27-ef4e429f8ae3)
+
+
