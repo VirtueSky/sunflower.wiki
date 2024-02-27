@@ -53,5 +53,6 @@ public class Player : MonoBehaviour
 
 ### Listener Events
 
-
-
+You can listener event by component `Event Listener` or by code
+- Listener by component
+- Listener by code
