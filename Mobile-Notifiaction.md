@@ -22,3 +22,34 @@
 
 - `Name Picture` : Name of pig picture
 - `Datas`: Is a list containing notification  `tiles` and notification `messages`
+
+### Send notification
+
+- If use pic picture, you need add component `Notification Prepare`
+
+![Screenshot 2024-02-28 111535](https://github.com/VirtueSky/sunflower/assets/102142404/26de56e7-2ed5-4ad7-be61-a75da64d9cd8)
+
+- Code demo send / schedule notification
+
+```csharp
+
+
+    [SerializeField] private List<NotificationVariable> listNotificationVariable;
+
+    void Start()
+    {
+        foreach (var notification in listNotificationVariable)
+        {
+            notification.Schedule();
+        }
+    }
+
+    public void SendNotification()
+    {
+        foreach (var notification in listNotificationVariable)
+        {
+            notification.Send();
+        }
+    }
+
+```
