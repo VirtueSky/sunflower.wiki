@@ -5,3 +5,5 @@
 
 
 ![Unity_4PNOo0ZFv7](https://github.com/VirtueSky/sunflower/assets/102142404/df38c7bd-2d89-4bec-8475-9d20e799199b)
+
+- Note: After changing manifest.json you need to click `Resolve Package` to save
