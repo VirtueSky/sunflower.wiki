@@ -16,3 +16,4 @@
 - [Level Editor](https://github.com/VirtueSky/sunflower/wiki/Level-Editor)
 - [Prime Tween](https://github.com/KyryloKuzyk/PrimeTween)
 - [UniTask](https://github.com/Cysharp/UniTask)
+- [Register Package](https://github.com/VirtueSky/sunflower/wiki/Register-Package)
