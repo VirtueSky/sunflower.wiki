@@ -31,6 +31,9 @@
 
 - Code demo send / schedule notification
 
+   + Send(): Send notification immediately when calling the function
+   + Schedule(): Schedule and will send notification after the time `Minute` set up in `Notification Chanel`
+
 ```csharp
 
 
@@ -53,3 +56,5 @@
     }
 
 ```
+
+   
