@@ -1,1 +1,1 @@
-[Doccument](https://github.com/KyryloKuzyk/PrimeTween)
+[Document](https://github.com/KyryloKuzyk/PrimeTween)
