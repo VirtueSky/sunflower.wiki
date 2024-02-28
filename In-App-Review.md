@@ -1,3 +1,9 @@
+# What
+- Rate and review in the app without you having to go to the store
+
+![iar-flow](https://github.com/VirtueSky/sunflower/assets/102142404/a897e91c-1d10-4830-9131-00eb6a276bbd)
+
+
 # Use
 ### Create scriptable In App Review
 - Open tab `In App Review` in `Sunflower Control Panel` > `Create Scriptable In App Review`
