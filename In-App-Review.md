@@ -8,3 +8,21 @@
 - You must add define symbols `VIRTUESKY_RATING` to use it.
 
 ![Screenshot 2024-02-28 112838](https://github.com/VirtueSky/sunflower/assets/102142404/abb4af88-eb28-4219-b3e2-cd8c330acc7a)
+
+### Rate and review
+
+```csharp
+
+public InAppReview inAppReview;
+
+    private void Start()
+    {
+        inAppReview.InitInAppReview();
+    }
+
+    public void RateAndReview()
+    {
+        inAppReview.RateAndReview();
+    }
+
+```
