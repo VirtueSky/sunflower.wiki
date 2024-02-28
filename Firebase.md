@@ -51,4 +51,6 @@ public LogEventFirebaseNoParam logEventStartGame;
     }
 
 ```
+# Debug View
 
+- Supports run debug view with just one button and you don't need to run commands in the terminal.
