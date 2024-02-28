@@ -14,4 +14,4 @@
 - [Firebase](https://github.com/VirtueSky/sunflower/wiki/Firebase)
 - [In App Review](https://github.com/VirtueSky/sunflower/wiki/In-App-Review)
 - [Level Editor](https://github.com/VirtueSky/sunflower/wiki/Level-Editor)
-- [Prime Tween](https://github.com/VirtueSky/sunflower/wiki/PrimeTween)
+- [Prime Tween](https://github.com/KyryloKuzyk/PrimeTween)
