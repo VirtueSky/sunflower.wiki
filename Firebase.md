@@ -51,6 +51,6 @@ public LogEventFirebaseNoParam logEventStartGame;
     }
 
 ```
-# Debug View
+# Debug View (Android only)
 
-- Supports run debug view with just one button and you don't need to run commands in the terminal.
+- Supports run debug view with just one button and you don't need to run commands in the terminal. That's very wonderful
