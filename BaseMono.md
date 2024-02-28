@@ -7,7 +7,7 @@ All class that inherit from `BaseMono` when called `Tick` (`LateTick` or `FixedT
 
 - Note: Because `BaseMono` register `Tick()` at `OnEnable()`, classes that inherit from BaseMono when needing to use OnEnable() and update with Tick() are required to inherit OnEnable() from BaseMono.
 
-- Demo correct usage
+- Demo correct usage (`Tick()` will work)
 
 ```csharp
 
@@ -30,7 +30,7 @@ public class Test : BaseMono
 
 ```
 
-- Demo incorrect usage
+- Demo incorrect usage (`Tick()` will not work)
 
 ```csharp
 
