@@ -129,4 +129,66 @@ public EventNoParam playerAttackEvent;
 - `Initialize Value`: Initialize default value for scriptable variable
 - `Is Set Data`: With `true` then change the value set in the dictionary, the value will automatically be saved to the file when pausing the game or exiting the game. Otherwise, it will not be installed, now the used value of `Scriptable Variable` is the runtime value
 - `Is Save Data`: With `true` the value will be saved to the file immediately. Otherwise, it will not be saved
-- `Is Raise Event: With `true` then any change to the value of `Scriptable Variable` will be `Raise Event`
+- `Is Raise Event`: With `true` then any change to the value of `Scriptable Variable` will be `Raise Event`
+- Change value by code
+
+```csharp
+ public StringVariable skinName;
+
+    void ChangeSkinName()
+    {
+        skinName.Value = "skin_2";
+    }
+
+```
+### Listener Variable
+
+- Listener by code
+
+```csharp
+ public StringVariable skinName;
+
+    private void OnEnable()
+    {
+        skinName.AddListener(HandleChangeSkin);
+    }
+
+    private void OnDisable()
+    {
+        skinName.RemoveListener(HandleChangeSkin);
+    }
+
+    void HandleChangeSkin(string skinName)
+    {
+        // handel skin
+    }
+
+```
+or
+
+```csharp
+public StringVariable skinName;
+
+    private void OnEnable()
+    {
+        skinName.OnRaised += HandleChangeSkin;
+    }
+
+    private void OnDisable()
+    {
+        skinName.OnRaised += HandleChangeSkin;
+    }
+
+    void HandleChangeSkin(string skinName)
+    {
+        // handel skin
+    }
+
+```
+- Listener by component
+
+Similar to Scriptable Event
+
+
+![Screenshot 2024-02-28 102918](https://github.com/VirtueSky/sunflower/assets/102142404/a48c74b4-6c4d-4859-9928-f76490f22638)
+
