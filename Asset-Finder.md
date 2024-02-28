@@ -6,7 +6,8 @@ The downside of `Scriptable Architecture` is the use of multiple `ScriptableObje
 ## Use
 - Use shortcut `Ctrl/Command` + `Shift` + `K` to open `Asset Finder Window`
 
-![asset_finder](https://github.com/VirtueSky/sunflower/assets/102142404/18edfa2e-d065-4976-8d5f-00e328f99dd7)
+![Unity_Sv0HnyC9Lp](https://github.com/VirtueSky/sunflower/assets/102142404/49346563-0fd4-4504-9786-1b99864ceda5)
+
 
 - `Uses` : Indicates the resources used in the asset
 - `Used By` : Indicates where the asset is used (in the scene or in other assets)
