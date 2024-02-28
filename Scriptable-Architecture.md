@@ -124,3 +124,9 @@ public EventNoParam playerAttackEvent;
 ![Screenshot 2024-02-28 095805](https://github.com/VirtueSky/sunflower/assets/102142404/e28e61ab-2e8d-4b54-9f22-1a5853093872)
 
 - `Scriptable Variables` also has a `Raise Event` capability similar to `Scriptable Events`. it can also have the same value as regular variables
+
+### Change value - Raise Event
+- `Initialize Value`: Initialize default value for scriptable variable
+- `Is Set Data`: With `true` then change the value set in the dictionary, the value will automatically be saved to the file when pausing the game or exiting the game. Otherwise, it will not be installed, now the used value of `Scriptable Variable` is the runtime value
+- `Is Save Data`: With `true` the value will be saved to the file immediately. Otherwise, it will not be saved
+- `Is Raise Event: With `true` then any change to the value of `Scriptable Variable` will be `Raise Event`
