@@ -176,7 +176,7 @@ public StringVariable skinName;
 
     private void OnDisable()
     {
-        skinName.OnRaised += HandleChangeSkin;
+        skinName.OnRaised -= HandleChangeSkin;
     }
 
     void HandleChangeSkin(string skinName)
@@ -192,3 +192,72 @@ Similar to Scriptable Event
 
 ![Screenshot 2024-02-28 102918](https://github.com/VirtueSky/sunflower/assets/102142404/a48c74b4-6c4d-4859-9928-f76490f22638)
 
+## Scriptable Event-Result
+
+- The way to create and use is similar to Scriptable Event, however it supports returning a value when Raised
+- Note: Scriptable Event-Result is only listened to by code
+
+### Raise Event
+
+```csharp
+
+    public StringEventBoolResult isSetupSkinSuccessEvent;
+
+    private bool isSetupSuccess;
+
+    void SetupSkin()
+    {
+        isSetupSuccess = isSetupSkinSuccessEvent.Raise("Skin_2");
+    }
+
+```
+### Listener Event
+
+```csharp
+
+public StringEventBoolResult isSetupSkinSuccessEvent;
+
+    private bool isSetupSuccess;
+
+    private void OnEnable()
+    {
+        isSetupSkinSuccessEvent.AddListener(HandleSetupSkin);
+    }
+
+    private void OnDisable()
+    {
+        isSetupSkinSuccessEvent.RemoveListener(HandleSetupSkin);
+    }
+
+    bool HandleSetupSkin(string skinName)
+    {
+        //Handle Setup Skin
+        return isSetupSuccess;
+    }
+
+```
+or
+
+```csharp
+
+public StringEventBoolResult isSetupSkinSuccessEvent;
+
+    private bool isSetupSuccess;
+
+    private void OnEnable()
+    {
+        isSetupSkinSuccessEvent.OnRaised += HandleSetupSkin;
+    }
+
+    private void OnDisable()
+    {
+        isSetupSkinSuccessEvent.OnRaised -= HandleSetupSkin;
+    }
+
+    bool HandleSetupSkin(string skinName)
+    {
+        //Handle Setup Skin
+        return isSetupSuccess;
+    }
+
+```
