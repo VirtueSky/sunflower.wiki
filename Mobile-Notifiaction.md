@@ -14,9 +14,11 @@
 - `Identifier` : Id of chanel
 - `Minute` : After time `Minute`, a notification will be sent
 - `Repeat` : With `true`, notification sending will be repeated
-- `Big Picture` : With `true`, notification use pig picture
+- `Big Picture` : With `true`, notification use pig picture.
+
 (note: File big picture must be place in folder `StreamingAsset`, Name Picture must contains file extension ex `.jpg`)
+
 ![mJSRu](https://github.com/VirtueSky/sunflower/assets/102142404/43466384-5675-4536-be65-5b89821011a0)
 
 - `Name Picture` : Name of pig picture
-- `Datas`: 
+- `Datas`: Is a list containing notification  `tiles` and notification `messages`
