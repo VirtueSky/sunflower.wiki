@@ -18,7 +18,7 @@ Scriptable Objects are an immensely powerful yet often underutilized feature of 
 
 - Option 3: Open tab `Scriptable Event` in `Sunflower Control Panel` 
 
-![create_event3](https://github.com/VirtueSky/sunflower/assets/102142404/9e3f3f05-0f45-4184-8a27-ef4e429f8ae3)
+![image](https://github.com/VirtueSky/sunflower/assets/102142404/0a8ba27d-85b2-45c6-a149-19dfd752b703)
 
 - Scriptable Event no parameter
 
@@ -115,3 +115,12 @@ public EventNoParam playerAttackEvent;
 ```
 
 ## Scriptable Variable
+### Create Scriptable Variable
+- Option 1: via menu `Create` > `Sunflower` > `Scriptable` > `Variables`
+- Option 2: menu item `Sunflower` > `Scriptable` > `Create Variable`
+- Option 3:  Open tab `Scriptable Variable` in `Sunflower Control Panel`
+- You can create Scriptable Variable with bool, float, int, string, object, Rect, Short Double, Transform, Vector3 values ...
+
+![Screenshot 2024-02-28 095805](https://github.com/VirtueSky/sunflower/assets/102142404/e28e61ab-2e8d-4b54-9f22-1a5853093872)
+
+- `Scriptable Variables` also has a `Raise Event` capability similar to `Scriptable Events`. it can also have the same value as regular variables
