@@ -58,6 +58,26 @@ static void CheckInternetConnection(Action actionConnected, Action actionDisconn
 ```csharp
 static AnimancerComponent PlayAnim(this AnimancerComponent animancerComponent, ClipTransition clip,Action _endAnim = null, float _durationFade = .2f, FadeMode mode = default)
 ```
+- `PauseClip`
+```csharp
+// Freeze a single animation on its current frame:
+static AnimancerComponent PauseClip(this AnimancerComponent animancerComponent, ClipTransition clip)
+```
+- `PauseAll`
+```csharp
+// Freeze all animations on their current frame
+static AnimancerComponent PauseAll(this AnimancerComponent animancerComponent)
+```
+- `StopClip`
+```csharp
+// Stop a single animation from affecting the character and rewind it to the start
+static AnimancerComponent StopClip(this AnimancerComponent animancerComponent, ClipTransition clip)
+```
+- `StopAll`
+```csharp
+// Stop all animations from affecting the character and rewind them to the start
+static AnimancerComponent StopAll(this AnimancerComponent animancerComponent)
+```
 Example
 ```csharp
    public AnimancerComponent animancerComponent;
@@ -67,4 +87,23 @@ Example
    {
        animancerComponent.PlayAnim(clip);
    }
+public void PauseAnimation()
+    {
+        animancerComponent.PauseClip(clip);
+    }
+
+    public void PauseAllAnimation()
+    {
+        animancerComponent.PauseAll();
+    }
+
+    public void StopAnimation()
+    {
+        animancerComponent.StopClip(clip);
+    }
+
+    public void StopAllAnimation()
+    {
+        animancerComponent.StopAll();
+    }
 ```
