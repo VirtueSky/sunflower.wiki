@@ -190,3 +190,35 @@ Example
         container.transform.ClearTransform();
     }
 ```
+
+## Common.SkeletonAnimation & Common.SkeletonGraphic
+
+- `Duration` Get duration animation
+```csharp
+static float Duration(this SkeletonAnimation skeletonAnimation, string animationName) // For skeleton animation
+static float Duration(this SkeletonGraphic skeletonGraphic, string animationName) // For skeleton graphic
+```
+- `Play` Clear state, play and initialize skeleton
+```csharp
+static SkeletonAnimation Play(this SkeletonAnimation skeletonAnimation, string animationName, bool loop = false) //for skeleton animation
+static SkeletonGraphic Play(this SkeletonGraphic skeletonGraphic, string animationName, bool loop = false) //for skeleton graphic
+```
+- `PlayOnly` Play only skeleton not clear state and not initialize skeleton
+```csharp
+static SkeletonAnimation PlayOnly(this SkeletonAnimation skeletonAnimation, string animationName, bool loop = false) //for skeleton animation
+static SkeletonGraphic PlayOnly(this SkeletonGraphic skeletonGraphic, string animationName, bool loop = false) //for skeleton graphic
+```
+- `SetSkin` Set new skin for skeleton
+```csharp
+static SkeletonAnimation SetSkin(this SkeletonAnimation skeletonAnimation, string skinName) //for skeleton animation
+static SkeletonAnimation SetSkin(this SkeletonAnimation skeletonAnimation, List<string> skinNames) //for skeleton animation
+static SkeletonGraphic SetSkin(this SkeletonGraphic skeletonGraphic, string skinName) //for skeleton graphic
+static SkeletonGraphic SetSkin(this SkeletonGraphic skeletonGraphic, List<string> skinNames) //for skeleton graphic
+```
+- `ChangeAttachment` 
+```csharp
+static SkeletonAnimation ChangeAttachment(this SkeletonAnimation skeletonAnimation, string slotName, string attachmentName)
+static SkeletonAnimation ChangeAttachment(this SkeletonAnimation skeletonAnimation, string slotName, List<string> attachmentNames)
+static SkeletonGraphic ChangeAttachment(this SkeletonGraphic skeletonGraphic, string slotName, string attachmentName)
+static SkeletonGraphic ChangeAttachment(this SkeletonGraphic skeletonGraphic, string slotName, List<string> attachmentNames)
+```
