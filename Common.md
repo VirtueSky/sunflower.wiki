@@ -14,6 +14,9 @@ static int GetNumberInAString(string str)
 static void CallActionAndClean(ref Action action)
 ```
 - `IsNullOrEmpty` check null or empty
+   - Check for null or empty list
+   - Check for null or empty array
+   - Check for null or empty dictionary
 ```csharp
 static bool IsNullOrEmpty<T>(this List<T> source) // check list
 static bool IsNullOrEmpty<T>(this T[] source) // check array
