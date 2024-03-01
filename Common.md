@@ -144,3 +144,35 @@ Example
        _boxCollider = player.FindComponentInChildWithTag<BoxCollider>("Player");
    }
 ```
+- `SetLayer` Set layer for this game object
+```csharp
+static GameObject SetLayer(this GameObject obj, int layerIndex)
+```
+- `SetLayerForAllChildObject` Set layer for this game object and all child of game object
+```csharp
+static GameObject SetLayerForAllChildObject(this GameObject obj, int layerIndex)
+```
+Example
+```csharp
+    public GameObject player;
+    public void SetLayerForAllChildPlayer()
+    {
+        player.SetLayerForAllChildObject(LayerMask.NameToLayer("Layer_Player"));
+    }
+```
+- `SetTag` Set tag for this game object
+```csharp
+static GameObject SetTag(this GameObject obj, string tag)
+```
+- `SetTagForAllChildObject` Set tag for this game object and  all child of game object
+```csharp
+static GameObject SetTagForAllChildObject(this GameObject obj, string tag)
+```
+Example
+```csharp
+    public GameObject player;
+    public void SetTagForAllChildPlayer()
+    {
+        player.SetTagForAllChildObject("Tag_Player");
+    }
+```
