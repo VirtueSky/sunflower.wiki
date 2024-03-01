@@ -92,3 +92,17 @@ void StopAnimation()
 ```csharp
 void Init()
 ```
+- `MixSkin` Add more skin to the current skin
+```csharp
+void MixSkin(string mixSkinName)
+void MixSkin(List<string> listMixSkinName)
+```
+- `MixNewSkin` Create a new skin then setup
+```csharp
+void MixNewSkin(string mixSkinName)
+void MixNewSkin(List<string> listMixSkinName)
+```
+- `SetSkin` Setup a new skin
+```csharp
+void SetSkin(string skinName)
+```
