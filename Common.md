@@ -51,3 +51,20 @@ static void CheckInternetConnection(Action actionConnected, Action actionDisconn
 // actionConnected => Action when connected to the internet
 // actionDisconnected => Action when losing internet connection
 ```
+
+## Common.Animancer
+
+- `PlayAnim`
+```csharp
+static AnimancerComponent PlayAnim(this AnimancerComponent animancerComponent, ClipTransition clip,Action _endAnim = null, float _durationFade = .2f, FadeMode mode = default)
+```
+Example
+```csharp
+   public AnimancerComponent animancerComponent;
+   public ClipTransition clip;
+
+   public void PlayAnimation()
+   {
+       animancerComponent.PlayAnim(clip);
+   }
+```
