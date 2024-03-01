@@ -30,3 +30,24 @@ static IDictionary<T1, T2> Shuffle<T1, T2>(this IDictionary<T1, T2> source) // s
 static IDictionary<TKey, TValue> MakeDictionary<TKey, TValue>(this TKey[] keys, TValue[] values) // Make a dictionary from an array of keys and an array of values
 static IDictionary<TKey, TValue> MakeDictionary<TKey, TValue>(this IList<TKey> keys, IList<TValue> values) // Make a dictionary from a list of keys and an array of values
 ```
+- `PickRandom`
+```csharp
+static T PickRandom<T>(this T[] collection) // Randomly select an element of the array
+static T PickRandom<T>(this List<T> collection) // Randomly select an element of the list
+```
+- `PickRandomAndIndex`
+```csharp
+static (T, int) PickRandomAndIndex<T>(this T[] collection) //  Randomly select an element and index of the array
+(T, int) PickRandomWithIndex<T>(this List<T> collection) // Randomly select an element and index of the list
+```
+- `InternetConnection`
+```csharp
+static IEnumerator InternetConnection(Action<bool> action)
+// if request internet success => action(true)
+// if request internet fail => action(false)
+```
+```csharp
+static void CheckInternetConnection(Action actionConnected, Action actionDisconnected)
+// actionConnected => Action when connected to the internet
+// actionDisconnected => Action when losing internet connection
+```
