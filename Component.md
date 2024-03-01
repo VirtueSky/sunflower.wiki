@@ -40,7 +40,7 @@ void StopClip(ClipTransition clip)
 void StopAll()
 
 ```
-## `AnimatorSkeletonComponent`
+## `AnimatorSkeletonComponent` & `AnimatorSkeletonUIComponent`
 
 - `Init` after use
 
@@ -65,5 +65,25 @@ void ChangeAnimationName(string animationName)
 ```csharp
 void FlipX(bool isFlipX = false)
 void FlipY(bool isFlipY = false)
+```
+- `ChangeDataAsset`
+```csharp
+void ChangeDataAsset(SkeletonDataAsset dataAsset);
+```
+- `AddAnimation`
+```csharp
+void AddAnimation(int trackIndex, string animationName, bool loop, float timeDelay = 0)
+```
+- `PlayAnimation`
+```csharp
+async UniTask<TrackEntry> PlayAnimation(int trackIndex, string animationName, bool loop = false, float speed = 1)
+```
+- `RegisterEvent`
+```csharp
+ void RegisterEvent(string eventName, Action actionEvent = null)
+```
+- `StopAnimation`
+```csharp
+void StopAnimation()
 ```
 
