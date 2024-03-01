@@ -25,3 +25,8 @@ static void Shuffle<T>(this T[] source) // shuffle the elements in the array
 static void Shuffle<T>(this List<T> source) // shuffle the elements in the list
 static IDictionary<T1, T2> Shuffle<T1, T2>(this IDictionary<T1, T2> source) // shuffle the elements in the dictionary
 ```
+- `MakeDictionary` 
+```csharp
+static IDictionary<TKey, TValue> MakeDictionary<TKey, TValue>(this TKey[] keys, TValue[] values) // Make a dictionary from an array of keys and an array of values
+static IDictionary<TKey, TValue> MakeDictionary<TKey, TValue>(this IList<TKey> keys, IList<TValue> values)
+```
