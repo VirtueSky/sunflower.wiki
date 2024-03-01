@@ -28,5 +28,5 @@ static IDictionary<T1, T2> Shuffle<T1, T2>(this IDictionary<T1, T2> source) // s
 - `MakeDictionary` 
 ```csharp
 static IDictionary<TKey, TValue> MakeDictionary<TKey, TValue>(this TKey[] keys, TValue[] values) // Make a dictionary from an array of keys and an array of values
-static IDictionary<TKey, TValue> MakeDictionary<TKey, TValue>(this IList<TKey> keys, IList<TValue> values)
+static IDictionary<TKey, TValue> MakeDictionary<TKey, TValue>(this IList<TKey> keys, IList<TValue> values) // Make a dictionary from a list of keys and an array of values
 ```
