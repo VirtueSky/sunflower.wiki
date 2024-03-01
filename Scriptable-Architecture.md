@@ -46,7 +46,9 @@ public class Player : MonoBehaviour
 }
 
 ```
-#### Raise by inspector (`Enable Debug Field` > button `Raise Event`)
+#### Raise by inspector (button `Raise Event`)
+
+- Note: It helps you find errors faster when encountering bugs and only works editor playing 
 
 ![event_noparm](https://github.com/VirtueSky/sunflower/assets/102142404/93b15d5e-cbdf-4874-a6cb-4f884b040197)
 
