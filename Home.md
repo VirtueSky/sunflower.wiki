@@ -18,3 +18,4 @@
 - [UniTask](https://github.com/Cysharp/UniTask)
 - [Register Package](https://github.com/VirtueSky/sunflower/wiki/Register-Package)
 - [Scripting Define Symbols](https://github.com/VirtueSky/sunflower/wiki/Scripting-Define-Symbols)
+- [Extensions](https://github.com/VirtueSky/sunflower/wiki/Extensions)
