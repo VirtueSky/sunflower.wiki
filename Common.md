@@ -127,3 +127,20 @@ static void IgnoreCollision2DListColliderWithCollider(Collider2D _collider, List
 ```csharp
 static void IgnoreCollision2DListColliderWithListCollider(List<Collider2D> _listCollider1, List<Collider2D> _listCollider2)
 ```
+
+## Common.Tag
+- `FindComponentInChildWithTag` Find component by tag
+```csharp
+static T FindComponentInChildWithTag<T>(this GameObject parent, string tag)
+```
+
+Example
+```csharp
+   public GameObject player;
+   private BoxCollider _boxCollider;
+
+   public void GetBoxColliderPlayer()
+   {
+       _boxCollider = player.FindComponentInChildWithTag<BoxCollider>("Player");
+   }
+```
