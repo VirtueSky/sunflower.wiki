@@ -87,23 +87,23 @@ Example
    {
        animancerComponent.PlayAnim(clip);
    }
-public void PauseAnimation()
-    {
-        animancerComponent.PauseClip(clip);
-    }
+   public void PauseAnimation()
+   {
+       animancerComponent.PauseClip(clip);
+   }
 
-    public void PauseAllAnimation()
-    {
-        animancerComponent.PauseAll();
-    }
+   public void PauseAllAnimation()
+   {
+       animancerComponent.PauseAll();
+   }
 
-    public void StopAnimation()
-    {
-        animancerComponent.StopClip(clip);
-    }
+   public void StopAnimation()
+   {
+       animancerComponent.StopClip(clip);
+   }
 
-    public void StopAllAnimation()
-    {
-        animancerComponent.StopAll();
-    }
+   public void StopAllAnimation()
+   {
+       animancerComponent.StopAll();
+   }
 ```
