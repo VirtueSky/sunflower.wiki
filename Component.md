@@ -10,7 +10,7 @@
 void PlayAnim(ClipTransition clip, Action _endAnim = null, float _durationFade = .2f, FadeMode mode = default)
 
 ```
-## `PauseClip`
+- `PauseClip`
 
 ```csharp
 
@@ -18,7 +18,7 @@ void PauseClip(ClipTransition clip)
 
 ```
 
-## `PauseAll`
+- `PauseAll`
 
 ```csharp
 
@@ -26,14 +26,14 @@ void PauseAll()
 
 ```
 
-## `StopClip`
+- `StopClip`
 
 ```csharp
 
 void StopClip(ClipTransition clip)
 
 ```
-## `StopAll`
+- `StopAll`
 
 ```csharp
 
