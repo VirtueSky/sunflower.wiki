@@ -106,3 +106,23 @@ void MixNewSkin(List<string> listMixSkinName)
 ```csharp
 void SetSkin(string skinName)
 ```
+
+## `BounceComponent`
+- Auto loop bounce
+## `Buoyancy2DComponent` & `BuoyancyComponent`
+- Support buoyancy in 2D and 3D
+## `EffectAppearComponent`
+- Support appear when `OnEnable()`
+## `EffectZoomInOutComponent`
+- Support loop zoom in out when `OnEnable()`
+## `MoveComponent`
+- Support move by point
+- Move on awake
+- Stop Move
+```csharp
+void StopMoving()
+```
+- Resume move
+```csharp
+void ResumeMoving()
+```
