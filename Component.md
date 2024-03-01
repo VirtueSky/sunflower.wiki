@@ -130,3 +130,10 @@ void ResumeMoving()
 - Support rotate when awake
 - Rotate along the x, y or z axis
 - Reverse rotation
+### `TimeRemainingComponent`
+- Support get time remaining
+- `InitTargetTime` after use
+```csharp
+void InitTargetTime() // Use the value input from the inspector to init
+void InitTargetTime(int year, int month, int day, int hour, int minute, int second)
+```
