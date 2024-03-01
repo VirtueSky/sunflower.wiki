@@ -40,6 +40,30 @@ void StopClip(ClipTransition clip)
 void StopAll()
 
 ```
+## `AnimatorSkeletonComponent`
 
+- `Init` after use
 
+```csharp
+
+void Init()
+
+```
+- `Initialize`
+
+```csharp
+
+void Initialize(bool reload = false)
+
+```
+- `ChangeAnimationName`
+```csharp
+void ChangeAnimationName(string animationName)
+```
+
+- `FlipX` & `FlipY`
+```csharp
+void FlipX(bool isFlipX = false)
+void FlipY(bool isFlipY = false)
+```
 
