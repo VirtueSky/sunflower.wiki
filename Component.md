@@ -126,3 +126,7 @@ void StopMoving()
 ```csharp
 void ResumeMoving()
 ```
+## `RotateComponent`
+- Support rotate when awake
+- Rotate along the x, y or z axis
+- Reverse rotation
