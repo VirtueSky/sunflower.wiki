@@ -137,3 +137,7 @@ void ResumeMoving()
 void InitTargetTime() // Use the value input from the inspector to init
 void InitTargetTime(int year, int month, int day, int hour, int minute, int second)
 ```
+- `GetTimeRemaining`
+```csharp
+TimeSpan GetTimeRemaining()
+```
