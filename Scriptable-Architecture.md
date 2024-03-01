@@ -57,7 +57,8 @@ You can listener event by component `Event Listener` or by code
 #### Listener by component
 
 
-![listener event 2](https://github.com/VirtueSky/sunflower/assets/102142404/301bcf20-50bf-49f8-9178-6a2e68024f1f)
+![Screenshot 2024-03-01 101428](https://github.com/VirtueSky/sunflower/assets/102142404/6eb0c7fa-3d2c-45bc-8122-decfc1fe237f)
+
 
 - `Binding`
   + `UNTIL_DISABLE` : the event is subscribed when `OnEnable()` and unsubscribed when `OnDisable()` 
@@ -65,6 +66,7 @@ You can listener event by component `Event Listener` or by code
 - `Event Response Data`
   + `Event` : Drag scriptable event here
   + `Response()` : Response() works similarly to a button's `OnClick`, When the above `Event` is raised, the functions embedded in `Response()` will be called
+- `Raise` & `valueDebug` : Similar to using raise event in inspector scriptable event, it helps you find errors faster when encountering bugs (it only works editor playing)
 
 #### Listener by code
 
