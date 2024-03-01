@@ -176,3 +176,17 @@ Example
         player.SetTagForAllChildObject("Tag_Player");
     }
 ```
+
+## Common.Transform
+- `ClearTransform` clear all child game object of transform
+```csharp
+static Transform ClearTransform(this Transform transform)
+```
+Example
+```csharp
+    public GameObject container;
+    public void ClearContainer()
+    {
+        container.transform.ClearTransform();
+    }
+```
