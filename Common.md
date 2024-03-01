@@ -19,3 +19,9 @@ static bool IsNullOrEmpty<T>(this List<T> source) // check list
 static bool IsNullOrEmpty<T>(this T[] source) // check array
 static bool IsNullOrEmpty<TKey, TValue>(this Dictionary<TKey, TValue> source) // check dictionary
 ```
+- `Shuffle`
+```csharp
+static void Shuffle<T>(this T[] source) // shuffle the elements in the array
+static void Shuffle<T>(this List<T> source) // shuffle the elements in the list
+static IDictionary<T1, T2> Shuffle<T1, T2>(this IDictionary<T1, T2> source) // shuffle the elements in the dictionary
+```
