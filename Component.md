@@ -86,4 +86,9 @@ async UniTask<TrackEntry> PlayAnimation(int trackIndex, string animationName, bo
 ```csharp
 void StopAnimation()
 ```
+## `SkinSkeletonComponent` & `SkinSkeletonUIComponent`
 
+- `Init` after use
+```csharp
+void Init()
+```
