@@ -42,7 +42,7 @@ void StopAll()
 ```
 ## `AnimatorSkeletonComponent` & `AnimatorSkeletonUIComponent`
 
-- `Init` after use
+- `Init` before use
 
 ```csharp
 
