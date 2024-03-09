@@ -40,6 +40,40 @@ void StopClip(ClipTransition clip)
 void StopAll()
 
 ```
+
+- Example
+```csharp
+
+    private HandleAnimancerComponent handleAnimancerComponent;
+    public ClipTransition animIdle;
+
+    public void PlayAnimIdle()
+    {
+        handleAnimancerComponent.PlayAnim(animIdle);
+    }
+
+    public void PauseAnimIde()
+    {
+        handleAnimancerComponent.PauseClip(animIdle);
+    }
+
+    public void PauseAllAnim()
+    {
+        handleAnimancerComponent.PauseAll();
+    }
+
+    public void StopIdle()
+    {
+        handleAnimancerComponent.StopClip(animIdle);
+    }
+
+    public void StopAllAnim()
+    {
+        handleAnimancerComponent.StopAll();
+    }
+
+```
+
 ## `AnimatorSkeletonComponent` & `AnimatorSkeletonUIComponent`
 
 - `Init` before use
