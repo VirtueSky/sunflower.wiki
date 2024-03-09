@@ -88,7 +88,7 @@ void StopAnimation()
 ```
 ## `SkinSkeletonComponent` & `SkinSkeletonUIComponent`
 
-- `Init` after use
+- `Init` before use
 ```csharp
 void Init()
 ```
