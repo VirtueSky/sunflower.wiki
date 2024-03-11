@@ -445,6 +445,23 @@ static SkeletonAnimation ChangeAttachment(this SkeletonAnimation skeletonAnimati
 static SkeletonGraphic ChangeAttachment(this SkeletonGraphic skeletonGraphic, string slotName, string attachmentName) //for skeleton graphic
 static SkeletonGraphic ChangeAttachment(this SkeletonGraphic skeletonGraphic, string slotName, List<string> attachmentNames) //for skeleton graphic
 ```
+Example `ChangeAttachment`:
+```csharp
+    public SkeletonAnimation skeletonAnimation;
+    public string slotName;
+    public string attachmentName;
+    public List<string> listAttachmentName;
+
+    public void ChangeAttachment()
+    {
+        skeletonAnimation.ChangeAttachment(slotName, attachmentName);
+    }
+
+    public void ChangeListAttachment()
+    {
+        skeletonAnimation.ChangeAttachment(slotName, listAttachmentName);
+    }
+```
 - `MixSkin`
 ```csharp
 static SkeletonAnimation MixSkin(this SkeletonAnimation skeletonAnimation, string mixSkinName) //for skeleton animation
