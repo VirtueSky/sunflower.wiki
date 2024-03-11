@@ -121,10 +121,41 @@ static IEnumerator InternetConnection(Action<bool> action)
 // if request internet success => action(true)
 // if request internet fail => action(false)
 ```
+Example `InternetConnection`:
 ```csharp
+    public void CheckConnectInternet()
+    {
+        StartCoroutine(Common.InternetConnection(isConnect =>
+        {
+            if (isConnect)
+            {
+                // handle has connected internet
+            }
+            else
+            {
+                // handle lost internet
+            }
+        }));
+    }
+```
+```csharp
+// use Coroutine of MonoGlobal to check
 static void CheckInternetConnection(Action actionConnected, Action actionDisconnected)
 // actionConnected => Action when connected to the internet
 // actionDisconnected => Action when losing internet connection
+```
+Example `CheckInternetConnection`:
+```csharp
+    public void CheckConnectInternet()
+    {
+        Common.CheckInternetConnection(() =>
+        {
+            // handle connected internet
+        }, () =>
+        {
+            // handle lose internet
+        });
+    }
 ```
 
 ## Common.Animancer
