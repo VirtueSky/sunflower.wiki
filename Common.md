@@ -13,17 +13,54 @@ static int GetNumberInAString(string str)
 ```csharp
 static void CallActionAndClean(ref Action action)
 ```
+Example `CallActionAndClean`:
+```csharp
+    public Action completed;
+    public void Handle()
+    {
+        Common.CallActionAndClean(ref completed);
+    }
+```
 - `IsNullOrEmpty` check null or empty
 ```csharp
 static bool IsNullOrEmpty<T>(this List<T> source) // Check for null or empty list
 static bool IsNullOrEmpty<T>(this T[] source) // Check for null or empty array
 static bool IsNullOrEmpty<TKey, TValue>(this Dictionary<TKey, TValue> source) // Check for null or empty dictionary
 ```
+Example `IsNullOrEmpty`:
+```csharp
+    public List<int> listInt;
+    public int[] arrayInt;
+    public Dictionary<int, string> dict;
+
+    public void CheckNullOrEmpty()
+    {
+        bool isListNull = listInt.IsNullOrEmpty();
+        bool isArrayNull = arrayInt.IsNullOrEmpty();
+        bool isDictNull = dict.IsNullOrEmpty();
+    }
+```
 - `Shuffle`
 ```csharp
 static void Shuffle<T>(this T[] source) // shuffle the elements in the array
 static void Shuffle<T>(this List<T> source) // shuffle the elements in the list
 static IDictionary<T1, T2> Shuffle<T1, T2>(this IDictionary<T1, T2> source) // shuffle the elements in the dictionary
+```
+Example `Shuffle`:
+```csharp
+    public List<int> listInt;
+    public int[] arrayInt;
+    public Dictionary<int, string> dict;
+
+    public void HandleShuffle()
+    {
+        // shuffle list
+        listInt.Shuffle();
+        //shuffle array
+        arrayInt.Shuffle();
+        // shuffle dict
+        dict.Shuffle();
+    }
 ```
 - `MakeDictionary` 
 ```csharp
