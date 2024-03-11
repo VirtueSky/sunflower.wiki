@@ -35,8 +35,11 @@ Example `IsNullOrEmpty`:
 
     public void CheckNullOrEmpty()
     {
+        // isListInt = true => listInt Null or Empty
         bool isListNull = listInt.IsNullOrEmpty();
+        // isArrayNull = true => arrayInt Null or Empty
         bool isArrayNull = arrayInt.IsNullOrEmpty();
+        // isDictNull = true => dict Null or Empty
         bool isDictNull = dict.IsNullOrEmpty();
     }
 ```
@@ -67,15 +70,50 @@ Example `Shuffle`:
 static IDictionary<TKey, TValue> MakeDictionary<TKey, TValue>(this TKey[] keys, TValue[] values) // Make a dictionary from an array of keys and an array of values
 static IDictionary<TKey, TValue> MakeDictionary<TKey, TValue>(this IList<TKey> keys, IList<TValue> values) // Make a dictionary from a list of keys and an array of values
 ```
+Example `MakeDictionary`:
+```csharp
+    public int[] arrayKey;
+    public string[] arrayValue;
+    public List<int> listKey;
+    public List<string> listValue;
+
+    public void HandleMakeDict()
+    {
+        IDictionary<int, string> dictMakeByArray = arrayKey.MakeDictionary(arrayValue);
+        IDictionary<int, string> dictMakeByList = listKey.MakeDictionary(listValue);
+    }
+```
 - `PickRandom`
 ```csharp
 static T PickRandom<T>(this T[] collection) // Randomly select an element of the array
 static T PickRandom<T>(this List<T> collection) // Randomly select an element of the list
 ```
+Example `PickRandom`:
+```csharp
+    public string[] arrayTest;
+    public List<string> listTest;
+
+    public void HandleRandom()
+    {
+        string valueRandomArray = arrayTest.PickRandom();
+        string valueRandomList = listTest.PickRandom();
+    }
+```
 - `PickRandomAndIndex`
 ```csharp
 static (T, int) PickRandomAndIndex<T>(this T[] collection) //  Randomly select an element and index of the array
-(T, int) PickRandomWithIndex<T>(this List<T> collection) // Randomly select an element and index of the list
+static (T, int) PickRandomWithIndex<T>(this List<T> collection) // Randomly select an element and index of the list
+```
+Example `PickRandomAndIndex`:
+```csharp
+    public string[] arrayTest;
+    public List<string> listTest;
+
+    public void HandleRandom()
+    {
+        (string valueRandomArray, int indexArray) = arrayTest.PickRandomAndIndex();
+        (string valueRandomList, int indexList) = listTest.PickRandomWithIndex();
+    }
 ```
 - `InternetConnection`
 ```csharp
