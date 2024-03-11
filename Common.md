@@ -354,6 +354,16 @@ Example
 static float Duration(this SkeletonAnimation skeletonAnimation, string animationName) // For skeleton animation
 static float Duration(this SkeletonGraphic skeletonGraphic, string animationName) // For skeleton graphic
 ```
+Example `Duration`:
+```csharp
+    public SkeletonAnimation skeletonAnimation;
+    public string animAttack;
+
+    public float GetDurationAttack()
+    {
+        return skeletonAnimation.Duration(animAttack);
+    }
+```
 - `Play` Clear state, play and initialize skeleton
 ```csharp
 static SkeletonAnimation Play(this SkeletonAnimation skeletonAnimation, string animationName, bool loop = false) //for skeleton animation
