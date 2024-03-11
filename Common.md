@@ -215,15 +215,34 @@ Example
 ```
 
 ## Common.Physic
-- `IgnoreCollisionListColliderWithCollider` Ignore Collision between a Collider and a list of Collider
+- `IgnoreCollision` Ignore Collision between a Collider and a list of Collider
 ```csharp
-static void IgnoreCollisionListColliderWithCollider(List<Collider> _listCollider, Collider _collider)
-static void IgnoreCollisionListColliderWithCollider(Collider _collider, List<Collider> _listCollider)
+// Ignore Collision between a Collider and a list of Collider
+static void IgnoreCollision(List<Collider> _listCollider, Collider _collider)
+// Ignore Collision between a Collider and a list of Collider
+static void IgnoreCollision(Collider _collider, List<Collider> _listCollider)
+// Ignore Collision between a list of Collider and a list of Collider
+static void IgnoreCollision(List<Collider> _listCollider1, List<Collider> _listCollider2)
 ```
-- `IgnoreCollisionListColliderWithListCollider` Ignore Collision between a list of Collider and a list of Collider
+Example `IgnoreCollision`:
 ```csharp
-static void IgnoreCollisionListColliderWithListCollider(List<Collider> _listCollider1, List<Collider> _listCollider2)
+    public Collider collider;
+    public List<Collider> listCollider;
+    public List<Collider> listCollider2;
+
+    public void IgnoreCollision()
+    {
+        Common.IgnoreCollision(collider, listCollider);
+        // Or
+        Common.IgnoreCollision(listCollider, collider);
+    }
+
+    public void IgnoreCollisionListColliderWithListCollider()
+    {
+        Common.IgnoreCollision(listCollider, listCollider2);
+    }
 ```
+
 - `IgnoreCollision2DListColliderWithCollider` Ignore Collision 2D between a Collider and a list of Collider
 ```csharp
 static void IgnoreCollision2DListColliderWithCollider(List<Collider2D> _listCollider, Collider2D _collider)
