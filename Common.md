@@ -369,15 +369,51 @@ Example `Duration`:
 static SkeletonAnimation Play(this SkeletonAnimation skeletonAnimation, string animationName, bool loop = false) //for skeleton animation
 static SkeletonGraphic Play(this SkeletonGraphic skeletonGraphic, string animationName, bool loop = false) //for skeleton graphic
 ```
+Example `Play`:
+```csharp
+    public SkeletonAnimation skeletonAnimation;
+    public string animAttack;
+
+    public void PlayAttack()
+    {
+        skeletonAnimation.Play(animAttack);
+    }
+```
 - `PlayOnly` Play only skeleton not clear state and not initialize skeleton
 ```csharp
 static SkeletonAnimation PlayOnly(this SkeletonAnimation skeletonAnimation, string animationName, bool loop = false) //for skeleton animation
 static SkeletonGraphic PlayOnly(this SkeletonGraphic skeletonGraphic, string animationName, bool loop = false) //for skeleton graphic
 ```
+Example `PlayOnly`:
+```csharp
+    public SkeletonAnimation skeletonAnimation;
+    public string animAttack;
+
+    public void PlayOnlyAttack()
+    {
+        skeletonAnimation.PlayOnly(animAttack);
+    }
+```
 - `AddAnimation` Add animation
 ```csharp
 static SkeletonAnimation AddAnimation(this SkeletonAnimation skeletonAnimation, int trackIndex, string animationName, bool loop, float timeDelay = 0)
 static SkeletonGraphic AddAnimation(this SkeletonGraphic skeletonGraphic, int trackIndex, string animationName, bool loop, float timeDelay = 0)
+```
+Example `AddAnimation`: both run and attack
+```csharp
+    public SkeletonAnimation skeletonAnimation;
+    public string animRun;
+    public string animAttack;
+
+    public void PlayRun()
+    {
+        skeletonAnimation.PlayOnly(animRun, true);
+    }
+
+    public void AddAttack()
+    {
+        skeletonAnimation.AddAnimation(1, animAttack, false);
+    }
 ```
 - `SetSkin` Set new skin for skeleton
 ```csharp
@@ -385,6 +421,22 @@ static SkeletonAnimation SetSkin(this SkeletonAnimation skeletonAnimation, strin
 static SkeletonAnimation SetSkin(this SkeletonAnimation skeletonAnimation, List<string> skinNames) //for skeleton animation
 static SkeletonGraphic SetSkin(this SkeletonGraphic skeletonGraphic, string skinName) //for skeleton graphic
 static SkeletonGraphic SetSkin(this SkeletonGraphic skeletonGraphic, List<string> skinNames) //for skeleton graphic
+```
+Example `SetSkin`:
+```csharp
+    public SkeletonAnimation skeletonAnimation;
+    public string skin1;
+    public List<string> listSkin;
+
+    public void SetSkin1()
+    {
+        skeletonAnimation.SetSkin(skin1);
+    }
+
+    public void SetListSkin()
+    {
+        skeletonAnimation.SetSkin(listSkin);
+    }
 ```
 - `ChangeAttachment` 
 ```csharp
@@ -399,4 +451,20 @@ static SkeletonAnimation MixSkin(this SkeletonAnimation skeletonAnimation, strin
 static SkeletonAnimation MixSkin(this SkeletonAnimation skeletonAnimation, List<string> mixSkinNames) //for skeleton animation
 static SkeletonGraphic MixSkin(this SkeletonGraphic skeletonGraphic, string mixSkinName) //for skeleton graphic
 static SkeletonGraphic MixSkin(this SkeletonGraphic skeletonGraphic, List<string> mixSkinNames) //for skeleton graphic
+```
+Example `MixSkin`:
+```csharp
+    public SkeletonAnimation skeletonAnimation;
+    public string mixSkin;
+    public List<string> listMixSkin;
+
+    public void MixSkin()
+    {
+        skeletonAnimation.MixSkin(mixSkin);
+    }
+
+    public void MixListSkin()
+    {
+        skeletonAnimation.MixSkin(listMixSkin);
+    }
 ```
