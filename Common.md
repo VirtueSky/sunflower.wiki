@@ -9,6 +9,19 @@ static int GetNumberInAString(string str)
 // exp: str = ab234dc => result: 234
 // exp: str = ab23df45 => result: 23
 ```
+Example `GetNumberInAString`:
+```csharp
+    private string text = "abe123";
+    private int number;
+
+    public void GetNumber()
+    {
+        number = Common.GetNumberInAString(text);
+        // Or
+        number = text.GetNumberInAString();
+        // result: number = 123;
+    }
+```
 - `CallActionAndClean` execute the call action and remove the original reference
 ```csharp
 static void CallActionAndClean(ref Action action)
