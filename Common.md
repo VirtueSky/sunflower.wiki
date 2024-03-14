@@ -351,23 +351,31 @@ Example
 
 - `Duration` Get duration animation
 ```csharp
-static float Duration(this SkeletonAnimation skeletonAnimation, string animationName) // For skeleton animation
-static float Duration(this SkeletonGraphic skeletonGraphic, string animationName) // For skeleton graphic
+static float Duration(this SkeletonAnimation skeletonAnimation, string animationName) // Get duration animation by animation name for skeleton animation
+static float Duration(this SkeletonAnimation skeletonAnimation, int track = 0) // Get duration animation by track index for skeleton animation
+static float Duration(this SkeletonGraphic skeletonGraphic, string animationName) // Get duration animation by animation name for skeleton graphic
+static float Duration(this SkeletonGraphic skeletonGraphic, int track = 0) // Get duration animation by track index for skeleton graphic
 ```
 Example `Duration`:
 ```csharp
     public SkeletonAnimation skeletonAnimation;
     public string animAttack;
+    public int trackIndex;
 
-    public float GetDurationAttack()
+    public float GetDurationByAnimationNameAttack()
     {
         return skeletonAnimation.Duration(animAttack);
+    }
+
+    public float GetDurationByTrackIndexAttack()
+    {
+        return skeletonAnimation.Duration(trackIndex);
     }
 ```
 - `Play` Clear state, play and initialize skeleton
 ```csharp
-static SkeletonAnimation Play(this SkeletonAnimation skeletonAnimation, string animationName, bool loop = false) //for skeleton animation
-static SkeletonGraphic Play(this SkeletonGraphic skeletonGraphic, string animationName, bool loop = false) //for skeleton graphic
+static SkeletonAnimation Play(this SkeletonAnimation skeletonAnimation, string animationName, bool loop = false, int trackIndex = 0) //for skeleton animation
+static SkeletonGraphic Play(this SkeletonGraphic skeletonGraphic, string animationName, bool loop = false, int trackIndex = 0) //for skeleton graphic
 ```
 Example `Play`:
 ```csharp
@@ -381,8 +389,8 @@ Example `Play`:
 ```
 - `PlayOnly` Play only skeleton not clear state and not initialize skeleton
 ```csharp
-static SkeletonAnimation PlayOnly(this SkeletonAnimation skeletonAnimation, string animationName, bool loop = false) //for skeleton animation
-static SkeletonGraphic PlayOnly(this SkeletonGraphic skeletonGraphic, string animationName, bool loop = false) //for skeleton graphic
+static SkeletonAnimation PlayOnly(this SkeletonAnimation skeletonAnimation, string animationName, bool loop = false, int trackIndex = 0) //for skeleton animation
+static SkeletonGraphic PlayOnly(this SkeletonGraphic skeletonGraphic, string animationName, bool loop = false, int trackIndex = 0) //for skeleton graphic
 ```
 Example `PlayOnly`:
 ```csharp
@@ -396,8 +404,8 @@ Example `PlayOnly`:
 ```
 - `AddAnimation` Add animation
 ```csharp
-static SkeletonAnimation AddAnimation(this SkeletonAnimation skeletonAnimation, int trackIndex, string animationName, bool loop, float timeDelay = 0)
-static SkeletonGraphic AddAnimation(this SkeletonGraphic skeletonGraphic, int trackIndex, string animationName, bool loop, float timeDelay = 0)
+static SkeletonAnimation AddAnimation(this SkeletonAnimation skeletonAnimation, int trackIndex, string animationName, bool loop, float timeDelay = 0f, float mixDuration = 0f)
+static SkeletonGraphic AddAnimation(this SkeletonGraphic skeletonGraphic, int trackIndex, string animationName, bool loop, float timeDelay = 0f, float mixDuration = 0f)
 ```
 Example `AddAnimation`: both run and attack
 ```csharp
