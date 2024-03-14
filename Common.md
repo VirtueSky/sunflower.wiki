@@ -402,6 +402,24 @@ Example `PlayOnly`:
         skeletonAnimation.PlayOnly(animAttack);
     }
 ```
+- `OnComplete` Completion event plays an animation
+```csharp
+static SkeletonAnimation OnComplete(this SkeletonAnimation skeletonAnimation, Action onComplete) // For skeleton animation
+static SkeletonGraphic OnComplete(this SkeletonGraphic skeletonGraphic, Action onComplete) // For skeleton graphic
+```
+Example `OnComplete`:
+```csharp
+    public SkeletonAnimation skeletonAnimation;
+    public string animAttack;
+
+    public void PlayAttack()
+    {
+        skeletonAnimation.PlayOnly(animAttack).OnComplete(() =>
+        {
+            // handle completed anim attack
+        });
+    }
+```
 - `AddAnimation` Add animation
 ```csharp
 static SkeletonAnimation AddAnimation(this SkeletonAnimation skeletonAnimation, int trackIndex, string animationName, bool loop, float timeDelay = 0f, float mixDuration = 0f) // Add animation for skeleton animation
