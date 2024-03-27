@@ -10,4 +10,58 @@ App is the struct helper reference to `MonoGlobal`. It provides the following su
 - `StopAllCoroutine`: stop all coroutine by MonoGlobal
 - `ToMainThread`:  Converts the specified action to one that runs on the main thread. The converted action will be invoked upon the next Unity Update event.
 - `RunOnMainThread`: Schedules the specifies action to be run on the main thread (game thread). The action will be invoked upon the next Unity Update event.
+- `Delay`: Handle delay
+
+Example
+```csharp
+    private void A()
+    {
+        App.Delay(1.5f, () => { Debug.Log("OnCompleted"); });
+    }
+```
+
+- `CancelDelay`:
+
+Example
+```csharp
+    private void A()
+    {
+        var handleDelay = App.Delay(1.5f, () => { Debug.Log("OnCompleted"); });
+        App.CancelDelay(handleDelay);
+    }
+```
+
+- `PauseDelay`:
+
+Example
+```csharp
+    private void A()
+    {
+        var handleDelay = App.Delay(1.5f, () => { Debug.Log("OnCompleted"); });
+        App.PauseDelay(handleDelay);
+    }
+```
+
+- `ResumeDelay`:
+
+Example
+```csharp
+    private void A()
+    {
+        var handleDelay = App.Delay(1.5f, () => { Debug.Log("OnCompleted"); });
+        App.ResumeDelay(handleDelay);
+    }
+```
+
+- `CancelAllDelay`, `PauseAllDelay`, `ResumeAllDelay`:
+
+Example
+```csharp
+    private void A()
+    {
+        App.CancelAllDelay();
+        App.PauseAllDelay();
+        App.ResumeAllDelay();
+    }
+```
 
