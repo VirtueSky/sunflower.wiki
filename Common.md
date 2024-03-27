@@ -404,8 +404,8 @@ Example `PlayOnly`:
 ```
 - `OnComplete` Completion event plays an animation
 ```csharp
-static SkeletonAnimation OnComplete(this SkeletonAnimation skeletonAnimation, Action onComplete) // For skeleton animation
-static SkeletonGraphic OnComplete(this SkeletonGraphic skeletonGraphic, Action onComplete) // For skeleton graphic
+static SkeletonAnimation OnComplete(this SkeletonAnimation skeletonAnimation, Action onComplete, int trackIndex = 0, MonoBehaviour target = null) // For skeleton animation
+static SkeletonGraphic OnComplete(this SkeletonGraphic skeletonGraphic, Action onComplete, int trackIndex = 0, MonoBehaviour target = null) // For skeleton graphic
 ```
 Example `OnComplete`:
 ```csharp
@@ -417,6 +417,23 @@ Example `OnComplete`:
         skeletonAnimation.PlayOnly(animAttack).OnComplete(() =>
         {
             // handle completed anim attack
+        });
+    }
+```
+- `OnUpdate` Update during play animation
+```csharp
+static SkeletonAnimation OnUpdate(this SkeletonAnimation skeletonAnimation, Action<float> onUpdate, int trackIndex = 0, MonoBehaviour target = null) // For skeleton animation
+static SkeletonGraphic OnUpdate(this SkeletonGraphic skeletonGraphic, Action<float> onUpdate, int trackIndex = 0, MonoBehaviour target = null) // For skeleton graphic
+```
+Example
+```csharp
+    [SerializeField] private SkeletonGraphic skeletonGraphic;
+    [SerializeField] private string animShoot;
+    private void PlayShoot()
+    {
+        skeletonGraphic.PlayOnly(animShoot, false).OnUpdate(f => { Debug.Log("update"); }).OnComplete(() =>
+        {
+            Debug.Log("completed");
         });
     }
 ```
