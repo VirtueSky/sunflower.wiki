@@ -1,4 +1,57 @@
 App is the struct helper reference to `MonoGlobal`. It provides the following support methods
+- `SubTick`, `SubFixedTick`, `SubLateTick`: Register to update on `MonoGlobal`
+
+Example
+```csharp
+    private void Awake()
+    {
+        App.SubTick(CustomUpdate);
+        App.SubFixedTick(CustomFixedUpdate);
+        App.SubLateTick(CustomLateUpdate);
+    }
+    
+    private void CustomUpdate()
+    {
+        Debug.Log("Update");
+    }
+
+    private void CustomFixedUpdate()
+    {
+        Debug.Log("Fixed Update");
+    }
+
+    private void CustomLateUpdate()
+    {
+        Debug.Log("Late Update");
+    }
+```
+
+- `UnSubTick`, `UnSubFixedTick`, `UnSubLateTick`: Cancel registration to perform updates on MonoGlobal
+
+Example
+```csharp
+    private void OnDisable()
+    {
+        App.UnSubTick(CustomUpdate);
+        App.UnSubFixedTick(CustomFixedUpdate);
+        App.UnSubLateTick(CustomLateUpdate);
+    }
+
+    private void CustomUpdate()
+    {
+        Debug.Log("Update");
+    }
+
+    private void CustomFixedUpdate()
+    {
+        Debug.Log("Fixed Update");
+    }
+
+    private void CustomLateUpdate()
+    {
+        Debug.Log("Late Update");
+    }
+```
 - `AddPauseCallback`: insert callback inside OnApplicationPause
 - `RemovePauseCallback`:remove callback inside OnApplicationPause if it exits
 - `AddFocusCallback`: insert callback inside OnApplicationFocus
