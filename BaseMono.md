@@ -51,3 +51,37 @@ public class Test : BaseMono
 }
 
 ```
+- If you do not inherit from `BaseMono` but still want to perform updates on `MonoGlobal`, you can register according to the example below
+```csharp
+public class Player : MonoBehaviour
+{
+    private void Awake()
+    {
+        App.SubTick(CustomUpdate);
+        App.SubFixedTick(CustomFixedUpdate);
+        App.SubLateTick(CustomLateUpdate);
+    }
+
+    private void OnDisable()
+    {
+        App.UnSubTick(CustomUpdate);
+        App.UnSubFixedTick(CustomFixedUpdate);
+        App.UnSubLateTick(CustomLateUpdate);
+    }
+
+    private void CustomUpdate()
+    {
+        Debug.Log("Update");
+    }
+
+    private void CustomFixedUpdate()
+    {
+        Debug.Log("Fixed Update");
+    }
+
+    private void CustomLateUpdate()
+    {
+        Debug.Log("Late Update");
+    }
+}
+```
