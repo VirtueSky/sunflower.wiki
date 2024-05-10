@@ -54,6 +54,7 @@ public class PlayAudio : MonoBehaviour
     public SoundData musicGame;
     public SoundData soundPlayer;
 
+    private SoundCache sfxCache;
 
     public void PlayMusicGame()
     {
@@ -79,27 +80,27 @@ public class PlayAudio : MonoBehaviour
 
     public void PlaySoundPlayer()
     {
-        playSfxEvent.Raise(soundPlayer);
+        sfxCache = playSfxEvent.Raise(soundPlayer);
     }
 
     public void PauseSoundPlayer()
     {
-        pauseSfxEvent.Raise(soundPlayer);
+        pauseSfxEvent.Raise(sfxCache);
     }
 
     public void ResumeSoundPlayer()
     {
-        resumeSfxEvent.Raise(soundPlayer);
+        resumeSfxEvent.Raise(sfxCache);
     }
 
     public void FinishSoundPlayer()
     {
-        finishSfxEvent.Raise(soundPlayer);
+        finishSfxEvent.Raise(sfxCache);
     }
 
     public void StopSoundPlayer()
     {
-        stopSfxEvent.Raise(soundPlayer);
+        stopSfxEvent.Raise(sfxCache);
     }
 
     public void StopAllSoundFX()
