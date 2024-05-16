@@ -6,6 +6,7 @@ The default profile will be 0 if you want to Load or Save in another profile you
 
 ### Note: Please consider carefully before updating to the new version (may cause loss of previous data)
 ### Use
+- Initialize data when loading the game: `GameData.Init()`
 - Change Profile: `GameData.ChangeProfile(int profile)`
 - Load Data: `GameData.Load()` Load all data from file for game, data will be loaded automatically when starting the game
 - Get Data: `GameData.Get("KEY", valueDefault);` use similar to PlayerPrefs
