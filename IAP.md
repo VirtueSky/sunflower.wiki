@@ -71,3 +71,15 @@ public class IapTest : MonoBehaviour
 
 ```
 ![Screenshot 2024-02-16 174939](https://github.com/VirtueSky/sunflower/assets/56286032/00f27c8a-e8b4-44dd-8d18-8c6580702634)
+
+### Restore Purchase
+Restore purchase only applies to Non-Consumable items
+
+Restore Purchase is a mandatory feature on iOS to be able to be released to the store.
+
+On Android when you successfully purchased RemoveAds. Then you uninstall your game and reinstall it. If you click buy remove ads again, google play system will report that you already own this item and can't buy it again, now the user has removed ads but the game still displays ads (incorrect). We will need to handle restore purchase of the user's purchased items so that the user avoids this situation.
+
+On Android restore purchase will be called automatically when you reinstall the game via method `ConfirmPendingPurchase` call in `OnInitialized`. On ios you will need to create a restore purchase button for the user to click
+
+When the restore is successful, it will automatically call the successful purchase callback of each item for further processing for the user
+
