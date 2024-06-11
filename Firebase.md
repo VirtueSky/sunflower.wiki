@@ -37,17 +37,17 @@ Now use remote config scriptable variables for necessary features.
 
 ```csharp
 
-public LogEventFirebaseNoParam logEventStartGame;
+    public LogEventFirebaseNoParam logEventStartGame;
     public LogEventFirebaseOneParam logEventWinLevel;
 
     void StartGame()
     {
-        logEventStartGame.LogEvent();
+        logEventStartGame.TrackEvent();
     }
 
     void WinLevel(string levelName)
     {
-        logEventWinLevel.LogEvent(levelName);
+        logEventWinLevel.TrackEvent(levelName);
     }
 
 ```
