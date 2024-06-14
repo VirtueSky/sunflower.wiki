@@ -1,4 +1,68 @@
-# Use
+## Use
+#### Note: From version 2.7.7 remove scriptable pool.
+Demo use from version 2.7.7
+```csharp
+    public GameObject objPrefab;
+    public List<PoolData> listPreSpawn;
+    private GameObject ins;
+
+    /// <summary>
+    /// Init Pool before use
+    /// </summary>
+    public void InitPool()
+    {
+        Pool.InitPool();
+    }
+
+    /// <summary>
+    /// Pre Spawn game object
+    /// </summary>
+    private void PreSpawn()
+    {
+        foreach (var poolData in listPreSpawn)
+        {
+            poolData.PreSpawn();
+        }
+    }
+
+    /// <summary>
+    /// Spawn game object
+    /// </summary>
+    public void SpawnObj()
+    {
+        ins = Pool.Spawn(objPrefab);
+        // or
+        ins = objPrefab.Spawn();
+    }
+
+    /// <summary>
+    /// DeSpawn game Object
+    /// </summary>
+    public void DeSpawnObj()
+    {
+        Pool.DeSpawn(ins);
+        // or
+        ins.DeSpawn();
+    }
+
+    /// <summary>
+    /// DeSpawn all pool
+    /// </summary>
+    public void DeSpawnAll()
+    {
+        Pool.DeSpawnAll();
+    }
+
+    /// <summary>
+    /// Destroy all game object pool
+    /// </summary>
+    public void DestroyAll()
+    {
+        Pool.DestroyAll();
+    }
+```
+
+Previous versions used the same as below
 ### Create ScriptableObject Pools (Open tab Pools Sunflower Control Panel)
 
 ![Pools](https://github.com/VirtueSky/sunflower/assets/56286032/bb2ab375-1b0a-4837-b0d8-faec02994c34)
