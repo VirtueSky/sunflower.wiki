@@ -62,7 +62,7 @@ Demo use from version 2.7.7
     }
 ```
 
-Previous versions used the same as below
+#### Previous versions used the same as below
 ### Create ScriptableObject Pools (Open tab Pools Sunflower Control Panel)
 
 ![Pools](https://github.com/VirtueSky/sunflower/assets/56286032/bb2ab375-1b0a-4837-b0d8-faec02994c34)
