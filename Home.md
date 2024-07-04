@@ -21,4 +21,5 @@
 - [Register Package](https://github.com/VirtueSky/sunflower/wiki/Register-Package)
 - [Scripting Define Symbols](https://github.com/VirtueSky/sunflower/wiki/Scripting-Define-Symbols)
 - [Extensions](https://github.com/VirtueSky/sunflower/wiki/Extensions)
+- [Touch Input](https://github.com/VirtueSky/sunflower/wiki/Touch-Input)
 - [Common](https://github.com/VirtueSky/sunflower/wiki/Common)
