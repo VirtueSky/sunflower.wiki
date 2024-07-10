@@ -39,7 +39,7 @@ public class IapRemoveAdsFail : IapPurchaseFailed
 }
 
 ```
-- Create and attach `PurchaseSuccess`/`PurchaseFail` to `IapDataVariable`
+- Create and attach scriptable `PurchaseSuccess`/`PurchaseFail` to `IapDataVariable`
 ![Screenshot 2024-02-16 173956](https://github.com/VirtueSky/sunflower/assets/56286032/28eda2c3-4406-4cf0-81ed-15b7f0d790e7)
 
 
