@@ -3,7 +3,7 @@
 - [BaseMono](https://github.com/VirtueSky/sunflower/wiki/BaseMono)
 - [App](https://github.com/VirtueSky/sunflower/wiki/App)
 - [Advertising](https://github.com/VirtueSky/sunflower/wiki/Advertising)
-- [Iap](https://github.com/VirtueSky/sunflower/wiki/IAP)
+- [Iap (In-App-Purchasing)](https://github.com/VirtueSky/sunflower/wiki/IAP-(In%E2%80%90App%E2%80%90Purchasing))
 - [ObjectPooling](https://github.com/VirtueSky/sunflower/wiki/Object-Pooling)
 - [Vibration](https://github.com/VirtueSky/sunflower/wiki/Vibration)
 - [Data](https://github.com/VirtueSky/sunflower/wiki/Data)
