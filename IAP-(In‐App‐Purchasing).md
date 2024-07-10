@@ -72,6 +72,8 @@ public class IapTest : MonoBehaviour
 ```
 ![Screenshot 2024-02-16 174939](https://github.com/VirtueSky/sunflower/assets/56286032/00f27c8a-e8b4-44dd-8d18-8c6580702634)
 
+- Note: You should use `OnPurchaseCompleted()` callback for ui setup after successful purchase. This callback is only called once when you click to buy
+
 ### Restore Purchase
 Restore purchase only applies to Non-Consumable items
 
