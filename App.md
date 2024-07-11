@@ -124,10 +124,3 @@ Example
         App.Delay(this, 1.5f, () => { Debug.Log("OnCompleted"); }); // the target is `this`
     }
 ```
-- Note: Safe Delay call when it had target, progress delay will be cancel when target was destroyed (The target is MonoBehaviour)
-```csharp
-    private void A()
-    {
-        App.Delay(this, 1.5f, () => { Debug.Log("OnCompleted"); }); // the target is `this`
-    }
-```
