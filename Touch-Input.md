@@ -15,9 +15,6 @@
     [SerializeField] private InputEventTouchStationary touchStationary;
     [SerializeField] private InputEventTouchCancel touchCancel;
 
-    public InputEventMouseDown onMouseDownEvent;
-    public InputEventMouseUpdate onMouseUpdateEvent;
-    public InputEventMouseUp onMouseUpEvent;
     public GameObject cube;
     public Camera camera;
 
@@ -28,58 +25,34 @@
         touchEndEvent.AddListener(EndTouch);
         touchStationary.AddListener(StationTouch);
         touchCancel.AddListener(CancelTouch);
-
-        onMouseDownEvent.AddListener(MouseDown);
-        onMouseUpdateEvent.AddListener(MouseUpdate);
-        onMouseUpEvent.AddListener(MouseUp);
     }
 
     #region Touch
 
-    private void StartTouch(Touch touch)
+    private void StartTouch(Vector3 v3)
     {
-        Debug.Log($"start: {touch.position}");
+        Debug.Log($"start: {v3}");
     }
 
-    private void MoveTouch(Touch touch)
+    private void MoveTouch(Vector3 v3)
     {
-        Debug.Log($"move: {touch.position}");
-        cube.transform.SetPositionXY(camera.ScreenToWorldPoint(touch.position));
-    }
-
-    private void EndTouch(Touch touch)
-    {
-        Debug.Log($"end: {touch.position}");
-    }
-
-    private void StationTouch(Touch touch)
-    {
-        Debug.Log($"station: {touch.position}");
-    }
-
-    private void CancelTouch(Touch touch)
-    {
-        Debug.Log($"cancel: {touch.position}");
-    }
-
-    #endregion
-
-    #region Mouse
-
-    private void MouseDown(Vector3 v3)
-    {
-        Debug.Log($"mouse down: {v3}");
-    }
-
-    private void MouseUpdate(Vector3 v3)
-    {
-        Debug.Log($"mouse update: {v3}");
+        Debug.Log($"move: {v3}");
         cube.transform.SetPositionXY(camera.ScreenToWorldPoint(v3));
     }
 
-    private void MouseUp(Vector3 v3)
+    private void EndTouch(Vector3 v3)
     {
-        Debug.Log($"mouse up: {v3}");
+        Debug.Log($"end: {v3}");
+    }
+
+    private void StationTouch(Vector3 v3)
+    {
+        Debug.Log($"station: {v3}");
+    }
+
+    private void CancelTouch(Vector3 v3)
+    {
+        Debug.Log($"cancel: {v3}");
     }
 
     #endregion
