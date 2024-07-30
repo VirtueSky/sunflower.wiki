@@ -42,3 +42,7 @@
         loginEvent.Raise();
     }
 ```
+
+- After calling `Login`, `statusLoginVariable` changes value
+   - `Successful`: Login successful and `serverCodeVariable` has value
+   - `Failed`: Login failed and `serverCodeVariable` is empty
