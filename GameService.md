@@ -3,7 +3,7 @@
 
 ### Use
 
-- Attach `GooglePlayGamesAuthentication` (for Android) and `AppleAuthentication` (for iOS) to scene, create event and variable
+- Attach `GooglePlayGamesAuthentication` (for Android) and `AppleAuthentication` (for iOS) to scene
 
 ![Screenshot 2024-07-30 094349](https://github.com/user-attachments/assets/52a6b58a-bc13-4f1f-a269-9772b60b9ab8)
 
