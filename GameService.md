@@ -12,3 +12,33 @@
 ![Screenshot 2024-07-30 094416](https://github.com/user-attachments/assets/ae0a637d-4062-483c-9587-f292eb6f99d7)
 
 - Demo script
+
+```csharp
+    public EventNoParam loginEvent;
+    public StatusLoginVariable statusLoginVariable;
+    public StringVariable serverCodeVariable;
+
+    private void OnEnable()
+    {
+        statusLoginVariable.AddListener(OnStatusLoginChange);
+    }
+
+    private void OnStatusLoginChange(StatusLogin obj)
+    {
+        switch (statusLoginVariable.Value)
+        {
+            case StatusLogin.Successful:
+                Debug.Log("login successful");
+                break;
+            case StatusLogin.Failed:
+                Debug.Log("login failed");
+                break;
+        }
+    }
+
+    [Button]
+    public void Login()
+    {
+        loginEvent.Raise();
+    }
+```
