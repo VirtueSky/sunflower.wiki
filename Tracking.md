@@ -1,11 +1,21 @@
 ## Firebase Tracking
-- Create scriptable tracking firebase
+
+- Install Firebase Analytics and add define symbols
+
+![Screenshot 2024-08-14 103106](https://github.com/user-attachments/assets/a7dac611-916a-42ef-8fc2-0c629f25b305)
+
+![Screenshot 2024-08-14 103345](https://github.com/user-attachments/assets/0546b35b-ad4a-4142-9282-6311c9b9fc47)
+
+
+
+- Create scriptable tracking firebase from sunflower control panel
+(or `right click` -> `Sunflower` -> `Tracking Event` -> `Firebase Analytic`)
 
 ![Screenshot 2024-02-28 152556](https://github.com/VirtueSky/sunflower/assets/102142404/801ed6cf-c73c-4574-8b1b-71fcee98cfe1)
 
 - Has scriptable log event no parameter and scriptable log event (1,2,3,4,5,6) parameter
 - You need to fill in `Event Name` and `Parameter Name` (for scriptable log event has parameter)
-- Log Event
+- Tracking event
 
 ```csharp
 
@@ -24,4 +34,28 @@
 
 ```
 ## Adjust Tracking
+- Open tab `Adjust` in Sunflower Control Panel to install adjust sdk and add define symbol
+- Create `AdjustSettings` and enter `AppToken`
+- Create `scriptable tracking adjust`
+
+![Screenshot 2024-08-14 105006](https://github.com/user-attachments/assets/a4d26a26-3de9-4a84-99ff-f7de5541ad89)
+
+- Init start tracking adjust
+```csharp
+    private void Start()
+    {
+        AppTracking.StartTrackingAdjust();
+    }
+```
+- Tracking event
+```csharp
+    public TrackingAdjust trackingStartGame;
+
+    void TrackingStartGame()
+    {
+        trackingStartGame.TrackEvent();
+    }
+```
+
+
 ## AppsFlyer Tracking
