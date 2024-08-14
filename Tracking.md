@@ -59,3 +59,25 @@
 
 
 ## AppsFlyer Tracking
+- Open tab `AppsFlyer` in Sunflower Control Panel to install AppsFlyer sdk and add define symbol
+- Create `AppsFlyerSetting` and enter `DevKey`
+- Create `Scriptable Tracking AppsFlyer`
+
+![Screenshot 2024-08-14 105713](https://github.com/user-attachments/assets/ec6888e1-6692-476b-ae3e-52899ab11e3a)
+
+- Init start tracking appsflyer
+```csharp
+    private void Start()
+    {
+        AppTracking.StartTrackingAppsFlyer();
+    }
+```
+- Tracking event
+```csharp
+    public TrackingAppsFlyerNoParam trackingStartGame;
+
+    void TrackingStartGame()
+    {
+        trackingStartGame.TrackEvent();
+    }
+```
