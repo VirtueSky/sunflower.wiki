@@ -11,7 +11,7 @@
 - [Scriptable Architecture](https://github.com/VirtueSky/sunflower/wiki/Scriptable-Architecture)
 - [Asset Finder](https://github.com/VirtueSky/sunflower/wiki/Asset-Finder)
 - [Mobile Notification](https://github.com/VirtueSky/sunflower/wiki/Mobile-Notifiaction)
-- [Firebase](https://github.com/VirtueSky/sunflower/wiki/Firebase)
+- [Remote Config](https://github.com/VirtueSky/sunflower/wiki/Remote-Config)
 - [In App Review](https://github.com/VirtueSky/sunflower/wiki/In-App-Review)
 - [Level Editor](https://github.com/VirtueSky/sunflower/wiki/Level-Editor)
 - [Prime Tween](https://github.com/KyryloKuzyk/PrimeTween)
