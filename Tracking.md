@@ -1,5 +1,5 @@
 ## Firebase Tracking
-- Create scriptable log event firebase
+- Create scriptable tracking firebase
 
 ![Screenshot 2024-02-28 152556](https://github.com/VirtueSky/sunflower/assets/102142404/801ed6cf-c73c-4574-8b1b-71fcee98cfe1)
 
