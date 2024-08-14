@@ -1,4 +1,4 @@
-## Firebase Tracking
+## Firebase Analytics Tracking
 
 - Install Firebase Analytics and add define symbols
 
