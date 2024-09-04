@@ -2,7 +2,8 @@
 
 - Install Firebase Analytics and add define symbols
 
-![Screenshot 2024-08-14 103106](https://github.com/user-attachments/assets/a7dac611-916a-42ef-8fc2-0c629f25b305)
+![Screenshot 2024-09-04 174221](https://github.com/user-attachments/assets/36726048-685e-46c0-9ea5-2d82f48c774d)
+
 
 ![Screenshot 2024-08-14 103345](https://github.com/user-attachments/assets/0546b35b-ad4a-4142-9282-6311c9b9fc47)
 
