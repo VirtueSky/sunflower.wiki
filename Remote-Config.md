@@ -2,7 +2,8 @@
 
 - Open tab `Firebase` in `Magic Panel`
 
-![Screenshot 2024-02-28 152147](https://github.com/VirtueSky/sunflower/assets/102142404/d3f59bc0-fcba-48a2-bfd6-baa6b0bd14e7)
+![Screenshot 2024-09-04 174221](https://github.com/user-attachments/assets/be070bec-d713-47a1-84e9-fd4fdcd374a4)
+
 
 - Install `Firebase Remote Config`, `Firebase Analytic` and dependencies if needed
 - Add scripting define symbols to use
