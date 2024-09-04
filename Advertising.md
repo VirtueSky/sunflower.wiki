@@ -6,7 +6,8 @@
 ## Setting
 ### Open tab Advertising in Magic Panel
 
-![Unity_VQgpBxTh7d](https://github.com/user-attachments/assets/b315f237-39f9-4277-be76-2101d2a69d82)
+![Unity_r1v2Ygg9sY](https://github.com/user-attachments/assets/9f48e6c7-492e-4a5b-9809-84ebdbe214ce)
+
 
 
   - Create AdClient and AdVariable  
