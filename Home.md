@@ -1,5 +1,5 @@
 ### Content
-- [Magic Panel](https://github.com/VirtueSky/sunflower/wiki/Control-Panel)
+- [Magic Panel](https://github.com/VirtueSky/sunflower/wiki/Magic-Panel)
 - [BaseMono](https://github.com/VirtueSky/sunflower/wiki/BaseMono)
 - [App](https://github.com/VirtueSky/sunflower/wiki/App)
 - [Advertising](https://github.com/VirtueSky/sunflower/wiki/Advertising)
