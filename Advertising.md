@@ -4,8 +4,11 @@
 
 # Use
 ## Setting
-### Open tab Advertising in Sunflower Control Panel
-![Screenshot 2024-02-16 165955](https://github.com/VirtueSky/sunflower/assets/56286032/21d8eff0-adca-450b-b95d-01fd31c7492d)
+### Open tab Advertising in Magic Panel
+
+![Unity_VQgpBxTh7d](https://github.com/user-attachments/assets/b315f237-39f9-4277-be76-2101d2a69d82)
+
+
   - Create AdClient and AdVariable  
   - Choose AdNetwork Max or Admob 
   - You can click install sdk if your project doesn't have it yet.
