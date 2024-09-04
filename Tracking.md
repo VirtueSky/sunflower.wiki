@@ -39,7 +39,8 @@
 - Create `AdjustSettings` and enter `AppToken`
 - Create `scriptable tracking adjust`
 
-![Screenshot 2024-08-14 105006](https://github.com/user-attachments/assets/a4d26a26-3de9-4a84-99ff-f7de5541ad89)
+![Screenshot 2024-09-04 175512](https://github.com/user-attachments/assets/b0fb9fad-dcf1-45dd-8419-21c9d183a55b)
+
 
 - Init start tracking adjust
 ```csharp
@@ -64,7 +65,8 @@
 - Create `AppsFlyerSetting` and enter `DevKey`
 - Create `Scriptable Tracking AppsFlyer`
 
-![Screenshot 2024-08-14 105713](https://github.com/user-attachments/assets/ec6888e1-6692-476b-ae3e-52899ab11e3a)
+![Screenshot 2024-09-04 175522](https://github.com/user-attachments/assets/a88b581b-6644-4cb4-a9b5-f665a60096a1)
+
 
 - Init start tracking appsflyer
 ```csharp
