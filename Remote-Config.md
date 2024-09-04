@@ -1,6 +1,6 @@
 # Setup
 
-- Open tab `Firebase` in `Sunflower Control Panel`
+- Open tab `Firebase` in `Magic Panel`
 
 ![Screenshot 2024-02-28 152147](https://github.com/VirtueSky/sunflower/assets/102142404/d3f59bc0-fcba-48a2-bfd6-baa6b0bd14e7)
 
