@@ -1,5 +1,5 @@
 # Advertising for unity
-(Tested with applovin >5.11.3 and google admob >8.5.2)
+(Tested with applovin > v5.11.3 and google admob > v8.5.2)
 
 
 # Use
