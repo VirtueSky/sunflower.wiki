@@ -6,9 +6,10 @@
 
 ![audio](https://github.com/VirtueSky/sunflower/assets/102142404/d497cd85-0152-4420-8fd0-31adf2e3e7b7)
 
-- If AudioManager is missing declarations, you can reset it to get it back or open the Audio tab in `Sunflower Control Panel` to create and drag it in
+- If AudioManager is missing declarations, you can reset it to get it back or open the Audio tab in `Magic Panel` to create and drag it in
 
-![audio2](https://github.com/VirtueSky/sunflower/assets/102142404/f1732725-4108-48a0-85a8-fc1dfcc615ec)
+![Screenshot 2024-09-04 173633](https://github.com/user-attachments/assets/23540d0c-946e-4706-bd4c-657936745c85)
+
 
 ### SoundComponent
 - Create a prefab `SoundComponent`
@@ -26,7 +27,7 @@ SoundComponentPool is responsible for spawning/despawning SoundComponent
 
 ### SoundData
 - `SoundData` contains `AudioClip`, and `loop`, `volume`, `fade music` parameters for customization
-- Create `SoundData` from `Sunflower Control Panel`
+- Create `SoundData` from `Magic Panel`
 
 ![sound_data](https://github.com/VirtueSky/sunflower/assets/102142404/ae1a9ce6-f59a-4a3c-a5db-05ae0b33744c)
 
