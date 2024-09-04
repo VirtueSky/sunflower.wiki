@@ -1,6 +1,9 @@
 # Use
-### Open tab In App Purchase in Sunflower Control Panel
-![iap](https://github.com/VirtueSky/sunflower/assets/56286032/fdda82e3-21a6-4417-a220-917bf3a3ea04)
+### Open tab In App Purchase in Magic Panel
+
+![Unity_sAPyn7oNwi](https://github.com/user-attachments/assets/14944638-0f00-4be9-9766-c2bfba7dd1fd)
+
+
 - Add id iap into `Skus Data` and `Generate Product From SKusData` to generate `IapDataVariable`
 - Create `Iap Purchase Product Event`
 - Create `Iap is Purchase Product Event`
