@@ -1,4 +1,5 @@
 Sunflower control center, handle all modules of sunflower
 - Use MenuItem `Sunflower -> Control Panel` or shortcut `Alt+1 / Option+1` to open Control Panel
 
-![Unity_xBIxWNs9GS](https://github.com/VirtueSky/sunflower/assets/102142404/1e824ba6-fe72-467f-908f-0519cc1e0377)
+
+![Unity_PSFbIRqK6B](https://github.com/user-attachments/assets/658a296e-335b-43e3-9fbe-78e201051c04)
