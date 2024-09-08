@@ -9,7 +9,8 @@
 
 - Open tab `GameService` in `Magic Panel` to install library and add define symbols
 
-![Screenshot 2024-07-30 094416](https://github.com/user-attachments/assets/ae0a637d-4062-483c-9587-f292eb6f99d7)
+<img width="915" alt="Screenshot 2024-09-08 at 21 02 44" src="https://github.com/user-attachments/assets/e29002b4-4893-4860-b5e2-f72a2befdebf">
+
 
 - Demo script
 
