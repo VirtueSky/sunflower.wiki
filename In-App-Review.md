@@ -6,7 +6,7 @@
 
 # Use
 ### Create scriptable In App Review
-- Open tab `In App Review` in `Sunflower Control Panel` > `Create Scriptable In App Review`
+- Open tab `In App Review` in `Magic Panel` > `Create Scriptable In App Review`
 
 ![Screenshot 2024-02-28 112655](https://github.com/VirtueSky/sunflower/assets/102142404/355e4071-c450-4923-8b9c-5c2afdfa8b8b)
 
