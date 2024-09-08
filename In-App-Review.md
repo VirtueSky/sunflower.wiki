@@ -8,7 +8,8 @@
 ### Create scriptable In App Review
 - Open tab `In App Review` in `Magic Panel` > `Create Scriptable In App Review`
 
-![Screenshot 2024-02-28 112655](https://github.com/VirtueSky/sunflower/assets/102142404/355e4071-c450-4923-8b9c-5c2afdfa8b8b)
+<img width="915" alt="Screenshot 2024-09-08 at 21 00 33" src="https://github.com/user-attachments/assets/d9698530-0211-4bd7-9971-f669445b9147">
+
 
 - Here, if you do not have the support libraries for `In App Review`, you can install.
 - You must add define symbols `VIRTUESKY_RATING` to use it.
