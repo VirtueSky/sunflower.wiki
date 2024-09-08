@@ -7,7 +7,8 @@
 - Open tab `Scripting Define Symbols` in `Magic Panel`
     + Here, you can `add` or `remove` flag define symbols
 
-![Screenshot 2024-02-28 144102](https://github.com/VirtueSky/sunflower/assets/102142404/2f472d87-fcd3-44f1-8d1a-a81bab86bd19)
+<img width="915" alt="Screenshot 2024-09-08 at 21 04 11" src="https://github.com/user-attachments/assets/a0ce5c04-1a0f-488f-8870-8e0e8af7137b">
+
 
 - Or you can open `Player Setting` > `Other` and add scripting define symbols
 
