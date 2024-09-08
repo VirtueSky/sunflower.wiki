@@ -18,7 +18,6 @@
 - [Prime Tween](https://github.com/KyryloKuzyk/PrimeTween)
 - [GameService](https://github.com/VirtueSky/sunflower/wiki/GameService)
 - [Tri-Inspector](https://github.com/codewriter-packages/Tri-Inspector)
-- [UniTask](https://github.com/Cysharp/UniTask)
 - [Component](https://github.com/VirtueSky/sunflower/wiki/Component)
 - [Register Package](https://github.com/VirtueSky/sunflower/wiki/Register-Package)
 - [Scripting Define Symbols](https://github.com/VirtueSky/sunflower/wiki/Scripting-Define-Symbols)
