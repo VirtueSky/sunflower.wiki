@@ -1,3 +1,14 @@
+```mermaid
+flowchart LR
+    AudioManager["Audio Manager"] --Object pulling--> SoundComponent(["Sound Component<br>(bring audio source)"])
+    SoundData[("Sound Data<br> (contains audio clip)")] --> EventPlaySfx & EventPlayMusic
+    subgraph Event
+    EventPlaySfx{Play Sound Fx Event} 
+    EventPlayMusic{Play Music Event}
+    end
+    EventPlaySfx & EventPlayMusic  --Raise--> AudioManager
+```
+
 ## Use
 - Use ObjectPooling to play audio
 ### AudioManager
