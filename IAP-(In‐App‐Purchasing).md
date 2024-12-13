@@ -9,6 +9,9 @@
 - Create `Iap is Purchase Product Event`
 
 (Note: Remove `Iap Purchase Product Event` and `Iap is Purchase Product Event` from version 3.2.2)
+
+- Attach `UnityServiceInitialization` to scene to initialize unity service
+
 ### Handle Purchase Success / Fail
 - Create script PurchaseSuccess inherit from `IapPurchaseSuccess` and PurchaseFail inherit from `IapPurchaseFailed`
 - Demo Script Purchase Success
