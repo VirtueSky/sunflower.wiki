@@ -8,3 +8,44 @@ Open tab Localization in Magic Panel (`Sunflower` > `Magic Panel` > `Localizatio
 - Google Translate API Key: API Keys are generated from the Credentials menu in API & Serivces on the Google Play Cloud Console
 
 ![image](https://github.com/user-attachments/assets/9a6c3ef3-eff6-4c71-b1cd-91f4b9c36261)
+
+- Spreasheet Key: your google sheet identifier, from your browser's address bar, you can extract your Google Sheet identifier. The format is like this:
+
+![image](https://github.com/user-attachments/assets/10da1878-759d-4920-92a3-7a1f7945553c)
+
+- Service Account Credential
+First, visit [Google API Console](https://console.cloud.google.com/). Pick `API & Services` > `Credentials` from sidebar menu.
+
+Create project if you don't have any. Then pick `Create Credentials` > `Service Account`.
+
+![image](https://github.com/user-attachments/assets/9fc44d7c-ffd1-4606-97a8-249f5ab36bab)
+
+Then please fill in all information
+
+![image](https://github.com/user-attachments/assets/579179cb-5ecf-4aa4-b04e-53e35c181139)
+
+Then create successful now you can get key service account Credential by click your new service account and select `Keys` tab. Pick `Add Key` > `Create New Key`.
+
+![image](https://github.com/user-attachments/assets/29ff2861-3d3f-4848-87b4-16645eb06808)
+
+![image](https://github.com/user-attachments/assets/b7c456a1-2e3b-4ea3-90f7-ff6696316fb8)
+
+After you have downloaded this key, copy its contents and fill in the `Service Account Credential` field
+
+***Note that you need to enable Google Sheet API service on google cloud console***
+
+![image](https://github.com/user-attachments/assets/d12a2de1-d96d-4ff4-9656-8d3be6a4d140)
+
+Now go back to your google sheet and share this sheet with the email of the service account you just created so this account has access
+
+![image](https://github.com/user-attachments/assets/7b350799-61b5-4071-ba61-bee6f8e7a943)
+
+![image](https://github.com/user-attachments/assets/022c3146-e038-4b30-80b6-925546ff63f3)
+
+
+At this point, you can press the import button right next to the spreadsheet field to retrieve all the data from the google sheet and create new locale text if not available. If available, the content will be updated, including changes. like adding a new language
+
+### Explore
+
+
+
