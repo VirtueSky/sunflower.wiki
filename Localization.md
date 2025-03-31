@@ -1,8 +1,8 @@
-Open tab Localization in Magic Panel (`Sunflower` > `Magic Panel` > `Localization` or short cut `Alt + 1` > `Localization`)
+Open tab Localization in Magic Panel (`Sunflower` > `Magic Panel` > `Localization` or short cut `Alt/Option + 1` > `Localization`)
 
 ![Screenshot 2025-03-31 171854](https://github.com/user-attachments/assets/68e1f73a-f3fa-46c4-8aa1-e5d948232336)
 
-### Setting
+## Setting
 - Avaiable Languages: List of languages supported in game localization
 - Detect Device Language: First time open app using device language to display locale
 - Google Translate API Key: API Keys are generated from the Credentials menu in API & Serivces on the Google Play Cloud Console
@@ -45,7 +45,24 @@ Now go back to your google sheet and share this sheet with the email of the serv
 
 At this point, you can press the import button right next to the spreadsheet field to retrieve all the data from the google sheet and create new locale text if not available. If available, the content will be updated, including changes. like adding a new language
 
-### Explore
+## Explore
 
+![Screenshot 2025-03-31 at 21 35 43](https://github.com/user-attachments/assets/448475d1-9831-449b-91ec-3ae10a9a7ad3)
+
+### Button in bottom bar
+
+- Setting : select locale setting
+- Reload : reload data display in explore tree
+- Create : menu create locale asset
+- Rename : rename selected locale in tree
+- Delete : delete selected locale asset in tree
+- Import : Import locale data from csv file
+- Export : Export current locale data in project to csv file
+- Translate By : Translate current selected locale asset in tree (only languages have field empty was translated)
+- Translate All : Translate all locale asset in project
+- Fill All Localetext: Sync language for all locale text same with list AvaiableLanguage
+- AppLanguage : button change current language using in project
+- Button Plus : add language for selected locale asset
+- Button Minus : remove language in selected locale asset
 
 
