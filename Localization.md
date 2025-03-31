@@ -65,4 +65,22 @@ At this point, you can press the import button right next to the spreadsheet fie
 - Button Plus : add language for selected locale asset
 - Button Minus : remove language in selected locale asset
 
+## Usages
 
+Attach locale component in to object you want to localization (ex: `LocaleTextComponent`, `LocaleFontComponent`, `LocaleMaterialComponent`...)
+
+![image](https://github.com/user-attachments/assets/715a4e45-a43f-4854-b8b3-c0b6e6f0ad16)
+
+For example, here we will localize Text curent level in the game, we will add component `LocaleTextComponent` which will automatically receive components and properties if the object contains `Text` or `TextMeshProUGUI` component.
+
+We will drag the `LocaleText` asset into the variable or create it directly with the create button. If the text changes value like (Level 1, Level 2, level 3...) we will use format args because the text level here has only one arg so the Format Args array will only have one element. In localeText text_level we fill in the text as follows
+
+![image](https://github.com/user-attachments/assets/18736ad7-293a-4be9-b3a3-8c9233d77a80)
+
+Now we want to change the value of the text level somewhere else, instead of declaring `TextMeshProUGUI` and changing the text as before, we will declare `LocaleTextComponent` and use the `UpdateArgs` function.
+
+```csharp
+[SerializeField] private LocaleTextComponent localeText;
+
+private void OnValueChanged(int level) { localeText.UpdateArgs($"{level + 1}"); }
+```
