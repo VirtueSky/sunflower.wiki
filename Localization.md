@@ -82,16 +82,16 @@ Attach locale component in to object you want to localization (ex: `LocaleTextCo
 
 ![Screenshot 2025-03-31 at 22 06 21](https://github.com/user-attachments/assets/e4814e77-6dea-431d-acca-798a9da89518)
 
-For example, here we will localize Text current level in the game, we will add component `LocaleTextComponent` which will automatically receive components and properties if the object contains `Text` or `TextMeshProUGUI` component.
+For example, here we will localize Text loading x% in the game, we will add component `LocaleTextComponent` which will automatically receive components and properties if the object contains `Text` or `TextMeshProUGUI` component.
 
-We will drag the `LocaleText` asset into the variable or create it directly with the create button. If the text changes value like (Level 1, Level 2, level 3...) we will use format args because the text level here has only one arg so the Format Args array will only have one element. In localeText text_level we fill in the text as follows
+We will drag the `LocaleText` asset into the variable. If the text changes value like (Loading 10%, Loading 20%, Loading 30%...) we will use format args because the text level here has only one arg so the Format Args array will only have one element. In localeText text_loading we fill in the text as follows
 
 ![Screenshot 2025-03-31 at 22 08 35](https://github.com/user-attachments/assets/9557f788-1575-489e-bea2-189e43c7c68b)
 
-Now we want to change the value of the text level somewhere else, instead of declaring `TextMeshProUGUI` and changing the text as before, we will declare `LocaleTextComponent` and use the `UpdateArgs` function.
+Now we want to change the value of the text loading somewhere else, instead of declaring `TextMeshProUGUI` and changing the text as before, we will declare `LocaleTextComponent` and use the `UpdateArgs` function.
 
 ```csharp
-[SerializeField] private LocaleTextComponent localeText;
+[SerializeField] private LocaleTextComponent localeTextComponent;
 
-private void OnValueChanged(int level) { localeText.UpdateArgs($"{level + 1}"); }
+private void OnValueChanged(int percent) { localeTextComponent.UpdateArgs($"{percent}"); }
 ```
