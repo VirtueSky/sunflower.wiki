@@ -60,18 +60,32 @@ At this point, you can press the import button right next to the spreadsheet fie
 - Export : Export current locale data in project to csv file
 - Translate By : Translate current selected locale asset in tree (only languages have field empty was translated)
 - Translate All : Translate all locale asset in project
-- Fill All Localetext: Sync language for all locale text same with list AvaiableLanguage
+- Fill All Localetext: Sync language for all locale text same with list AvailableLanguage
 - AppLanguage : button change current language using in project
 - Button Plus : add language for selected locale asset
 - Button Minus : remove language in selected locale asset
 
 ## Usages
 
+Create locale asset
+- Option 1: Use button create in bottom bar (Explore tab)
+
+![Screenshot 2025-03-31 at 21 56 59](https://github.com/user-attachments/assets/077a497b-baef-4374-b67d-5ef5e0e2e808)
+
+- Option 2: Right click on folder > Create > Sunflower > Localization > (Select locale asset)
+
+![Screenshot 2025-03-31 at 21 51 08](https://github.com/user-attachments/assets/96a3de47-6e2a-4f67-a5e0-957d28714dff)
+
+Locale asset after created
+
+![Screenshot 2025-03-31 at 21 59 51](https://github.com/user-attachments/assets/3dcaca18-48fc-4a3b-a55c-80c593a3a29c)
+
+
 Attach locale component in to object you want to localization (ex: `LocaleTextComponent`, `LocaleFontComponent`, `LocaleMaterialComponent`...)
 
 ![image](https://github.com/user-attachments/assets/715a4e45-a43f-4854-b8b3-c0b6e6f0ad16)
 
-For example, here we will localize Text curent level in the game, we will add component `LocaleTextComponent` which will automatically receive components and properties if the object contains `Text` or `TextMeshProUGUI` component.
+For example, here we will localize Text current level in the game, we will add component `LocaleTextComponent` which will automatically receive components and properties if the object contains `Text` or `TextMeshProUGUI` component.
 
 We will drag the `LocaleText` asset into the variable or create it directly with the create button. If the text changes value like (Level 1, Level 2, level 3...) we will use format args because the text level here has only one arg so the Format Args array will only have one element. In localeText text_level we fill in the text as follows
 
