@@ -1,0 +1,1 @@
+Open tab Localization in Magic Panel (`Sunflower` > `Magic Panel` > `Localization` or short cut `Alt + 1` > `Localization`)
