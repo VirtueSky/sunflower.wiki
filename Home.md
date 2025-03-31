@@ -8,6 +8,7 @@
 - [Vibration](https://github.com/VirtueSky/sunflower/wiki/Vibration)
 - [Data](https://github.com/VirtueSky/sunflower/wiki/Data)
 - [Audio](https://github.com/VirtueSky/sunflower/wiki/Audio)
+- [Localization](https://github.com/VirtueSky/sunflower/wiki/Localization)
 - [Scriptable Architecture](https://github.com/VirtueSky/sunflower/wiki/Scriptable-Architecture)
 - [Asset Finder](https://github.com/VirtueSky/sunflower/wiki/Asset-Finder)
 - [Mobile Notification](https://github.com/VirtueSky/sunflower/wiki/Mobile-Notifiaction)
