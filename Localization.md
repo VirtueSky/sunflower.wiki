@@ -40,9 +40,6 @@ Now go back to your google sheet and share this sheet with the email of the serv
 
 ![image](https://github.com/user-attachments/assets/7b350799-61b5-4071-ba61-bee6f8e7a943)
 
-![image](https://github.com/user-attachments/assets/022c3146-e038-4b30-80b6-925546ff63f3)
-
-
 At this point, you can press the import button right next to the spreadsheet field to retrieve all the data from the google sheet and create new locale text if not available. If available, the content will be updated, including changes. like adding a new language
 
 ## Explore
