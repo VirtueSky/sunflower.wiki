@@ -5,6 +5,8 @@ After inheriting from [BaseMono](https://github.com/VirtueSky/sunflower/blob/mai
 
 All class that inherit from `BaseMono` when called `Tick` (`LateTick` or `FixedTick`) will be updated at only one [MonoGlobal](https://github.com/VirtueSky/sunflower/blob/main/VirtueSky/Global/MonoGlobal.cs) (inherited from `Monobehaviour`).
 
+- [What is the benefit of one single MonoBehavior class?](https://stackoverflow.com/questions/66893467/what-is-the-benefit-of-one-single-monobehavior-class)
+
 - Note: Because `BaseMono` register `Tick()` at `OnEnable()`, classes that inherit from BaseMono when needing to use OnEnable() and update with Tick() are required to inherit OnEnable() from BaseMono.
 
 - Demo correct usage (`Tick()` will work)
