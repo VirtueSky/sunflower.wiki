@@ -56,3 +56,4 @@ https://github.com/user-attachments/assets/085b06ca-fee8-4d0d-bc67-68d24276adb6
 https://github.com/user-attachments/assets/93f947f5-a5c5-4e6d-9c30-a95843ac7e3e
 
 
+==> It seems that `System.Linq` generates more GC than `VirtueSky.Linq`
