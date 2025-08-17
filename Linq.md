@@ -44,7 +44,7 @@ It will be a little different from **System.Linq** that `Select` is replaced wit
 
 
 
-### Build development check profiler
+### Build development check profiler (Test GC)
 
 - Process benchmark `System.Linq`
 
