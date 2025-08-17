@@ -9,10 +9,10 @@ It will be a little different from **System.Linq** that `Select` is replaced wit
 
 
 ## Benchmark
-- Environment:
+### Environment:
   - Unity 6000.0.44f1, Build Android IL2CPP
   - Device Redmi Note 10S (Ram 8GB, CPU 2.05GHz, Android 13)
-- Setup Test:
+### Setup Test:
   - Array size N = 100000 (int)
   - Seed = 42
   - Warmup inters = 3
@@ -41,3 +41,18 @@ It will be a little different from **System.Linq** that `Select` is replaced wit
 | Where + Aggregate     | 5.211 / 5.901                    | 1.254 / 1.794                       | 0.0 / 0.0                            | 784.0 / 784.0                           |
 | Where + Select -> Sum | 5.436 / 6.154                    | 1.693 / 1.926                       | 0.0 / 0.0                            | 784.0 / 784.0                           |
 | Where -> Sum          | 4.458 / 6.312                    | 1.815 / 2.011                       | 0.0 / 0.0                            | 784.0 / 784.0                           |
+
+
+### Build development check profiler
+
+- Process benchmark `System.Linq`
+
+
+https://github.com/user-attachments/assets/085b06ca-fee8-4d0d-bc67-68d24276adb6
+
+- Process benchmark `VirtueSky.Linq`
+
+
+https://github.com/user-attachments/assets/93f947f5-a5c5-4e6d-9c30-a95843ac7e3e
+
+
