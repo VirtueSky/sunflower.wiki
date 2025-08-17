@@ -48,12 +48,14 @@ It will be a little different from **System.Linq** that `Select` is replaced wit
 - Process benchmark `System.Linq`
 
 
-https://github.com/user-attachments/assets/085b06ca-fee8-4d0d-bc67-68d24276adb6
+https://github.com/user-attachments/assets/316766d7-db88-4808-9e7a-86476eb31c64
+
 
 - Process benchmark `VirtueSky.Linq`
 
 
-https://github.com/user-attachments/assets/93f947f5-a5c5-4e6d-9c30-a95843ac7e3e
+
+https://github.com/user-attachments/assets/d740b441-d49d-45df-9f7f-3f9e45cc0021
 
 
 ==> It seems that `System.Linq` generates more GC than `VirtueSky.Linq`
