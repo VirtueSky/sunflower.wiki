@@ -19,7 +19,7 @@ It will be a little different from **System.Linq** that `Select` is replaced wit
   - Measure inters = 8
   - Inner loops = 1
 
-| Method                | `System.Linq` (Best/Avg) (Time ms) | `VirtueSky.Linq` (Best/Avg) (Time ms) |
+| Method                | `System.Linq` <br> Best/Avg (ms) | `VirtueSky.Linq` <br> Best/Avg (ms) |
 |-----------------------|----------------------------------|-------------------------------------|
 | Aggregate             | 9.106 / 9.313                    | 0.650 / 0.657                       |
 | Any                   | 0.012 / 0.012                    | 0.004 / 0.004                       |
