@@ -1,4 +1,4 @@
-### Introduction
+## Introduction
 ```mermaid
 flowchart LR
     Unity.Serialization{Unity.Serialization} --> W(Write) & R(Read) 
@@ -27,3 +27,21 @@ The default profile will be 0 if you want to Load or Save in another profile you
 - DeleteAll: `GameData.DeleteAll()` to delete the entire key
 - Backup: `GameData.Backup()` Get raw byte[] of all data of profile
 - Restore: `GameData.Restore(byte[] bytes)` Load from byte[]
+
+## Comparison: DataStorage (Sunflower) vs PlayerPrefs in Unity
+
+The table below summarizes the main pros and cons between **DataStorage (Sunflower Framework)** and **PlayerPrefs** in Unity.
+
+| Criteria | DataStorage (Sunflower) | PlayerPrefs |
+|-----------|--------------------------|--------------|
+| **Structure & Data Types** | Supports multiple data types (bool, int, float, string, object...), with an auto-save mechanism. | Only supports int, float, and string. Does not support object or vector types. |
+| **Extensibility** | Can be extended via serialization/binary files, easier migration and versioning. | Limited extensibility, no versioning or advanced save structure. |
+| **Security & Stability** | Saves data to separate files that can be encrypted or have controlled paths – safer than PlayerPrefs. | Stores data in registry/plist/xml, easily editable by users. |
+| **Ease of Use** | Requires initial setup, more complex coding. | Extremely simple, easy-to-use API. |
+| **Recommended Use Case** | Suitable for games with complex data systems, requiring synchronization across modules (Ads, IAP, Remote Config...). | Best for small data like settings, flags, or current level tracking. |
+
+## Conclusion
+
+- **PlayerPrefs**: Ideal for prototypes or small data, fast and simple to implement.  
+- **DataStorage (Sunflower)**: Recommended for larger projects that require a clear data architecture, better maintainability, and scalability.
+
