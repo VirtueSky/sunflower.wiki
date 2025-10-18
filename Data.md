@@ -47,6 +47,13 @@ The table below summarizes the main pros and cons between **DataStorage (Sunflow
 
 ## Benchmark Results: Data Systems Comparison
 
+### Environment
+- Unity 6000.0.58f2
+- IL2CPP
+- SamSung A04/ Ram 3GB/32GB
+### Setup test
+- Perform read/write/read/erase 1000 times.
+
 The table below presents the benchmark results comparing **PlayerPrefs**
 and **GameData** (Sunflower DataStorage) performance.
 
@@ -61,3 +68,6 @@ and **GameData** (Sunflower DataStorage) performance.
 | Write time (ms)         | 25          | 27 | 24 | 27 | 29 | 26,4 |       37 | 28 | 26 | 23 | 31 | 29    |
 | Read time (ms)          | 25          | 31 | 35 | 25 | 37 | 30,6 |       20 | 24 | 27 | 27 | 26 | 24,8  |
 | Delete time (ms)        | 29          | 39 | 30 | 39 | 26 | 32,6 |       16 | 14 | 13 | 22 | 17 | 16,4  |
+
+
+[Project benchmark here](https://github.com/VirtueSky/Benchmark/tree/main/Assets/Scripts/BenchmarkDataSystem)
