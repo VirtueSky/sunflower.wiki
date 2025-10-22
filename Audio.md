@@ -15,7 +15,8 @@ flowchart LR
 - Manage play, pause, resume, stop, finish, volume change of sound
 - Attaches the `AudioManager` to the game object contained in the scene. The declarations in the AudioManager will be automatically generated and appended
 
-![audio](https://github.com/VirtueSky/sunflower/assets/102142404/d497cd85-0152-4420-8fd0-31adf2e3e7b7)
+<img width="758" height="687" alt="Screenshot 2025-10-22 192049" src="https://github.com/user-attachments/assets/fbec0289-015f-4741-9749-2c4c11fe7be4" />
+
 
 - If AudioManager is missing declarations, you can reset it to get it back or open the Audio tab in `Magic Panel` to create and drag it in
 
