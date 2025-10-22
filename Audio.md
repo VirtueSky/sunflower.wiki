@@ -41,6 +41,9 @@ SoundComponentPool is responsible for spawning/despawning SoundComponent
 ![sound pool](https://github.com/VirtueSky/sunflower/assets/102142404/3e7cfa13-66e7-44a5-a5be-7b8c316cad10)
 
 ### SoundData
+
+<img width="796" height="602" alt="Screenshot 2025-10-22 191716" src="https://github.com/user-attachments/assets/38de66f9-ef58-4677-97bc-a67ec574f96c" />
+
 - `SoundData` contains `AudioClip`, and `loop`, `volume`, `fade music` parameters for customization
 - Create `SoundData` from `Magic Panel`
 
