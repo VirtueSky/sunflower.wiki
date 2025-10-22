@@ -21,6 +21,10 @@ flowchart LR
 
 ![Screenshot 2024-09-04 173633](https://github.com/user-attachments/assets/23540d0c-946e-4706-bd4c-657936745c85)
 
+- Do more with the Explore tab
+
+<img width="936" height="636" alt="Screenshot 2025-10-22 191046" src="https://github.com/user-attachments/assets/091206ca-c65e-49a6-8d28-328b33cfb289" />
+
 
 ### SoundComponent
 - Create a prefab `SoundComponent`
