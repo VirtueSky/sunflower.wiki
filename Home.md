@@ -16,7 +16,7 @@
 - [Tracking](https://github.com/VirtueSky/sunflower/wiki/Tracking)
 - [In App Review](https://github.com/VirtueSky/sunflower/wiki/In-App-Review)
 - [Level Editor](https://github.com/VirtueSky/sunflower/wiki/Level-Editor)
-- [Prime Tween](https://github.com/KyryloKuzyk/PrimeTween)
+- [Tween](https://github.com/VirtueSky/sunflower/wiki/Tween)
 - [GameService](https://github.com/VirtueSky/sunflower/wiki/GameService)
 - [Tri-Inspector](https://github.com/codewriter-packages/Tri-Inspector)
 - [Component](https://github.com/VirtueSky/sunflower/wiki/Component)
