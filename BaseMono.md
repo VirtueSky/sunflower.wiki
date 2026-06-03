@@ -150,9 +150,23 @@ The above picture illustrates the difference between the two methods.
 
 Let's do a benchmark with Unity's performance tools. The benchmark will spawn 10 000 gameobjects each with a mover script which moves these cubes up and down.
 
-Illustration of the example scene using the traditional method.
-
 Now let's see the results of the bechmarks.
 <img width="1118" height="734" alt="4085b" src="https://github.com/user-attachments/assets/b5c23135-6d23-49b4-b1aa-b41c35327494" />
 
 Not surprisingly IL2CPP leading the competition by far however it’s still interesting that the Update Manager is still twice as fast as the traditional way. If we profiled the execution of the Traditional method’s IL2CPP build we would find many Unity specific calls like check if the GameObject exists before invoking a component method etc. and these would explain the longer execution time. We can also make the conclusion that IL2CPP in this case is far faster than Mono, usually around twice as fast. The benchmark ran for one minute prior to a 5 seconds warmup and both scripting backends had the ideal compiler setting.
+
+## My benchmark results.
+Samsung A54 5G device, IL2CPP
+
+### Update 10000 in MonoBehaviour's Update method.
+
+https://github.com/user-attachments/assets/60c691b2-fd49-4611-868f-06fb027ad801
+
+
+### Update 10000 on the Update method of a single MonoBehaviour via the Update Manager system.
+
+https://github.com/user-attachments/assets/9e6fefe9-83a3-432f-affa-0ebaa8e08571
+
+The total cost of the update is cheaper than the traditional method by approximately 2.5ms.
+
+
